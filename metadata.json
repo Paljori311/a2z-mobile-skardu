@@ -1,0 +1,6 @@
+{
+  "name": "A2Z Mobile Skardu",
+  "description": "Skardu's premier showroom for genuine new and certified pre-owned smartphones, accessories, installment plans, and repair services at Ali Plaza, Hussaini Chowk. Managed by Muhammad Ilyas (CEO).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

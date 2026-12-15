@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A2Z Mobile Skardu — Muhammad Ilyas (CEO)</title>
+  <meta name="description" content="A2Z Mobile Skardu: Official showroom for genuine new & used phones, repairs, accessories, and easy installments at Ali Plaza, Hussaini Chowk. CEO: Muhammad Ilyas.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-red-600 selection:text-white">
+
+  <!-- Top Location Strip -->
+  <div class="bg-slate-900 border-b border-slate-800 text-xs text-slate-300 py-2 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2 truncate">
+        <span class="text-red-500">📍</span>
+        <span class="truncate">Shop 57–58, 2nd Floor, Ali Plaza, Hussaini Chowk, Skardu</span>
+      </div>
+      <div class="hidden md:flex items-center gap-4 text-slate-400">
+        <span class="text-white font-medium">CEO: Muhammad Ilyas</span>
+        <span>·</span>
+        <span>📞 0355-5119884</span>
+        <span>·</span>
+        <span>PTA Approved Certified</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-slate-950/95 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-8">
+      
+      <!-- Official Logo with Circular Delta Emblem -->
+      <a href="#home" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-10 h-10 shrink-0">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow">
+            <path d="M 18 70 A 38 38 0 1 1 82 70 C 84 82, 76 87, 68 85 C 62 83, 58 74, 53 40 C 52 32, 48 32, 47 40 L 30 76 Q 26 83, 35 83 L 64 83" stroke="#E51E2B" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="text-xl font-bold tracking-tight text-white leading-none">
+            A2Z<span class="text-red-500 ml-0.5">Mobile</span>
+          </div>
+          <div class="text-[9.5px] font-semibold tracking-wider text-slate-400 uppercase mt-1">Importer & Wholesaler</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#smartphones" class="hover:text-red-400 transition-colors">Smartphones</a>
+        <a href="#accessories" class="hover:text-red-400 transition-colors">Accessories</a>
+        <a href="#installments" class="hover:text-red-400 transition-colors">Installments</a>
+        <a href="#about" class="hover:text-red-400 transition-colors">About</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button onclick="openCart()" class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-white flex items-center gap-2 text-sm">
+          <span>🛒</span>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cartCountBadge" class="w-5 h-5 rounded-full bg-red-600 text-white text-xs font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <a href="https://wa.me/923555119884?text=Assalam-o-Alaikum,%20I%20am%20inquiring%20about%20product%20availability%20and%20pricing%20at%20A2Z%20Mobile%20Skardu." target="_blank" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white text-sm font-semibold shadow-lg shadow-red-600/30">
+          <span>💬 WhatsApp Inquiry</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative pt-12 pb-20 border-b border-slate-800 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-red-500">
+            <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+            <span>Official Retailer & Service Lab · Ali Plaza, Skardu</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+            Find your next phone.<br>
+            <span class="bg-gradient-to-r from-red-500 via-rose-400 to-amber-300 bg-clip-text text-transparent">
+              Love every moment.
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            Skardu’s trusted technology hub for sealed brand-new flagships, certified pre-owned devices, original spares, component-level repairs, and instant installment plans under the leadership of <strong class="text-white font-semibold">Muhammad Ilyas (CEO)</strong>.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#smartphones" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-semibold text-sm shadow-xl shadow-red-600/30 transition-all">
+              Browse Phones ↗
+            </a>
+            <a href="#installments" class="px-5 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold text-sm">
+              Calculate Installments
+            </a>
+            <a href="https://wa.me/923555119884?text=Assalam-o-Alaikum,%20I%20am%20inquiring%20about%20available%20smartphones%20and%20pricing%20at%20A2Z%20Mobile%20Skardu." target="_blank" class="px-5 py-3.5 rounded-xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-300 font-semibold text-sm">
+              💬 WhatsApp Inquiry
+            </a>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800 grid grid-cols-3 gap-4 text-slate-400 text-xs">
+            <div><span class="block text-white font-bold text-sm">0355-5119884</span>Direct WhatsApp & Call</div>
+            <div><span class="block text-white font-bold text-sm">Shop 57–58</span>2nd Floor, Ali Plaza</div>
+            <div><span class="block text-white font-bold text-sm">100% PTA</span>Approved Verified</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="p-8 rounded-3xl bg-gradient-to-b from-slate-900 to-slate-950 border border-red-950/50 shadow-2xl text-center space-y-4">
+            <div class="text-xs uppercase font-bold tracking-wider text-red-400">A2Z Mobile Showroom</div>
+            <div class="text-6xl py-4">📱⚡</div>
+            <h3 class="text-xl font-bold text-white">Galaxy S24 Ultra & iPhone 15 Pro</h3>
+            <p class="text-xs text-slate-400">Box-packed sealed or certified pre-owned with check warranty.</p>
+            <div class="pt-2">
+              <a href="#smartphones" class="inline-block px-5 py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 text-white text-xs font-semibold shadow-md shadow-red-600/30">
+                View Live Catalogue
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smartphones Catalog -->
+  <section id="smartphones" class="py-20 border-b border-slate-800 bg-slate-950/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-red-500 mb-1">Live Stock & Showroom</div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white">Explore Available Smartphones</h2>
+          <p class="text-slate-400 text-sm mt-1">Sealed box-packed and certified pre-owned devices in Skardu.</p>
+        </div>
+        <div class="text-xs text-slate-400 bg-slate-900 border border-slate-800 px-3.5 py-2 rounded-xl">
+          🟢 Updated daily with Skardu market rates
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div class="space-y-4 mb-8">
+        <div class="flex items-center gap-2 overflow-x-auto pb-2" id="brandTabs">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-6">
+            <input id="searchInput" type="text" placeholder="Search phone name, specs (e.g. S24, Redmi, 256GB)..." oninput="renderCatalog()" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white text-sm placeholder:text-slate-500 focus:outline-none focus:border-red-500">
+          </div>
+          <div class="sm:col-span-3">
+            <select id="conditionFilter" onchange="renderCatalog()" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white text-sm focus:outline-none focus:border-red-500">
+              <option value="All">All Conditions (New & Used)</option>
+              <option value="Brand New">Brand New Box Pack</option>
+              <option value="Certified Used">Certified Pre-Owned</option>
+            </select>
+          </div>
+          <div class="sm:col-span-3">
+            <select id="sortFilter" onchange="renderCatalog()" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white text-sm focus:outline-none focus:border-red-500">
+              <option value="featured">Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Installment Calculator -->
+  <section id="installments" class="py-20 border-b border-slate-800 bg-slate-900/40">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <div class="text-xs font-semibold uppercase tracking-wider text-red-500 mb-2">Flexible Kisht Financing</div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">Smart Installment Calculator</h2>
+        <p class="text-slate-400 text-sm mt-1">Easy monthly payments for residents and employees in Skardu.</p>
+      </div>
+
+      <div class="rounded-3xl bg-slate-900 border border-slate-800 p-6 sm:p-10 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label class="text-sm font-semibold text-slate-200">Phone Retail Price (PKR)</label>
+              <span id="priceDisplay" class="text-lg font-bold font-mono text-white">PKR 120,000</span>
+            </div>
+            <input id="priceInput" type="range" min="25000" max="400000" step="5000" value="120000" oninput="calculateKisht()" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-red-500">
+          </div>
+
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label class="text-sm font-semibold text-slate-200">Down Payment (<span id="downPctDisplay">30%</span>)</label>
+              <span id="downAmountDisplay" class="text-sm font-mono text-slate-300">PKR 36,000</span>
+            </div>
+            <input id="downInput" type="range" min="20" max="60" step="5" value="30" oninput="calculateKisht()" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-red-500">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-slate-200 mb-2">Tenure Duration</label>
+            <div class="grid grid-cols-4 gap-2">
+              <button onclick="setTenure(3)" id="btnM3" class="py-2.5 rounded-xl text-xs font-semibold border bg-slate-950 border-slate-800 text-slate-400">3 Months</button>
+              <button onclick="setTenure(6)" id="btnM6" class="py-2.5 rounded-xl text-xs font-semibold border bg-gradient-to-r from-red-600 to-rose-600 text-white">6 Months</button>
+              <button onclick="setTenure(9)" id="btnM9" class="py-2.5 rounded-xl text-xs font-semibold border bg-slate-950 border-slate-800 text-slate-400">9 Months</button>
+              <button onclick="setTenure(12)" id="btnM12" class="py-2.5 rounded-xl text-xs font-semibold border bg-slate-950 border-slate-800 text-slate-400">12 Months</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-6 rounded-2xl bg-slate-950 border border-red-950/60 flex flex-col justify-between space-y-6">
+          <div>
+            <div class="text-xs uppercase font-bold text-red-500 tracking-wider">Plan Summary</div>
+            <div class="text-xs text-slate-400 mt-3">Estimated Monthly Installment</div>
+            <div id="monthlyDisplay" class="text-3xl font-extrabold text-red-400 font-mono mt-1">PKR 15,680 / mo</div>
+          </div>
+
+          <div class="space-y-2 text-xs text-slate-400 border-t border-slate-800 pt-3">
+            <div class="flex justify-between"><span>Financed Balance:</span><span id="financedDisplay" class="text-slate-200 font-mono">PKR 84,000</span></div>
+            <div class="flex justify-between"><span>Requirements:</span><span class="text-slate-200">CNIC + 1 Skardu Guarantor</span></div>
+          </div>
+
+          <button onclick="applyKishtWhatsApp()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-semibold text-sm shadow-xl shadow-red-600/30 transition-all">
+            💬 Apply via WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Page: Google Map, CEO Profile & Official Business Card -->
+  <section id="about" class="py-20 border-b border-slate-800 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <div class="text-xs font-semibold uppercase tracking-wider text-red-500 mb-2">Verified Showroom & Leadership</div>
+        <h2 class="text-3xl font-bold text-white">About A2Z Mobile Skardu</h2>
+        <p class="text-slate-400 text-sm mt-1">Shop No. 57, 58, 2nd Floor, Ali Plaza, Hussaini Chowk, Skardu · Led by Muhammad Ilyas (CEO).</p>
+      </div>
+
+      <!-- Large Google Map Section -->
+      <div class="mb-10 rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl">
+        <div class="p-4 bg-slate-900 border-b border-slate-800 flex items-center justify-between flex-wrap gap-2 text-xs">
+          <div class="flex items-center gap-2 text-white font-bold">
+            <span class="text-red-500">📍</span>
+            <span>Hussaini Chowk, Ali Plaza 2nd Floor, Skardu</span>
+          </div>
+          <a href="https://maps.app.goo.gl/GXWGRsBA16NnxUVo7" target="_blank" class="text-red-400 hover:text-white font-semibold">
+            Open in Google Maps App ↗
+          </a>
+        </div>
+        <div class="w-full h-80 sm:h-96">
+          <iframe 
+            src="https://maps.google.com/maps?q=35.2974966,75.6333333&hl=en&z=16&output=embed"
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="A2Z Mobile Skardu Location Map"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Business Card Showcase -->
+      <div class="mb-12 rounded-3xl bg-slate-900 border border-red-900/40 p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden border border-slate-700 shadow-2xl">
+            <img src="/assets/aistudio/image_270bd3ca.png" alt="Official Business Card of Muhammad Ilyas CEO A2Z Mobile Skardu" class="w-full h-auto">
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-4">
+          <div>
+            <span class="text-xs text-red-400 font-bold uppercase tracking-wider">Chief Executive Officer</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold text-white">MUHAMMAD ILYAS</h3>
+            <p class="text-xs text-slate-400">Founder & CEO — A2Z Mobile Skardu</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+              <div class="text-slate-400 text-[10px]">Mobile / WhatsApp</div>
+              <div class="font-bold text-white font-mono">03555119884</div>
+            </div>
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+              <div class="text-slate-400 text-[10px]">Telenor Line</div>
+              <div class="font-bold text-white font-mono">03408103337</div>
+            </div>
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+              <div class="text-slate-400 text-[10px]">Skardu Landline</div>
+              <div class="font-bold text-white font-mono">05815 553391</div>
+            </div>
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+              <div class="text-slate-400 text-[10px]">Email</div>
+              <div class="font-bold text-white truncate">Muhammad.ilyas7007@gmail.com</div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="https://maps.app.goo.gl/GXWGRsBA16NnxUVo7" target="_blank" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white text-xs font-semibold shadow-md shadow-red-600/30">
+              🗺️ Open in Google Maps ↗
+            </a>
+            <a href="https://wa.me/923555119884?text=Assalam-o-Alaikum,%20I%20am%20inquiring%20about%20product%20availability%20and%20pricing%20at%20A2Z%20Mobile%20Skardu." target="_blank" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold">
+              💬 WhatsApp Inquiry
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 py-10 border-t border-slate-800 text-xs text-slate-500 text-center">
+    <div class="max-w-7xl mx-auto px-4 space-y-2">
+      <div class="font-bold text-white text-sm">
+        A2Z<span class="text-red-500">Mobile</span> SKARDU
+      </div>
+      <p>Muhammad Ilyas (CEO) · Shop 57–58, 2nd Floor, Ali Plaza, Hussaini Chowk</p>
+      <p>03555119884 · 03408103337 · 05815 553391</p>
+      <p>© 2026 A2Z Mobile. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/923555119884?text=Assalam-o-Alaikum,%20I%20am%20inquiring%20about%20product%20availability%20and%20pricing%20at%20A2Z%20Mobile%20Skardu." target="_blank" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs sm:text-sm shadow-xl flex items-center gap-2 border border-emerald-400/30">
+    <span>💬 WhatsApp Inquiry</span>
+  </a>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex justify-end">
+    <div class="w-full max-w-md bg-slate-900 h-full p-6 flex flex-col justify-between border-l border-slate-800 overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-4">
+          <h3 class="font-bold text-white text-base">Shopping Cart</h3>
+          <button onclick="closeCart()" class="text-slate-400 hover:text-white">✕ Close</button>
+        </div>
+        <div id="cartItemsList" class="space-y-3">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-slate-800 space-y-3">
+        <div class="flex justify-between font-bold text-white text-sm">
+          <span>Subtotal:</span>
+          <span id="cartSubtotal" class="font-mono text-red-400">PKR 0</span>
+        </div>
+
+        <form onsubmit="checkoutCart(event)" class="space-y-2">
+          <input id="orderName" type="text" placeholder="Your Name" required class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+          <input id="orderPhone" type="tel" placeholder="Phone Number" required class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+          <select id="orderFulfillment" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs">
+            <option value="Pickup">Self-Pickup at Shop 57-58, Ali Plaza</option>
+            <option value="Delivery">Home Delivery in Skardu City</option>
+          </select>
+          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-semibold text-xs shadow-lg">
+            Confirm & Send Order via WhatsApp ↗
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const SHOP_WHATSAPP = "923555119884";
+
+    const products = [
+      { id: 1, brand: "Samsung", name: "Galaxy S24 Ultra", condition: "Brand New", price: 389999, ram: "12GB", rom: "256GB", camera: "200MP Quad", battery: "5000 mAh" },
+      { id: 2, brand: "Apple", name: "iPhone 15 Pro", condition: "Certified Used", price: 315000, ram: "8GB", rom: "128GB", camera: "48MP Main", battery: "98% Battery" },
+      { id: 3, brand: "Samsung", name: "Galaxy A55 5G", condition: "Brand New", price: 134999, ram: "8GB", rom: "256GB", camera: "50MP OIS", battery: "5000 mAh" },
+      { id: 4, brand: "Xiaomi", name: "Redmi Note 13 Pro+", condition: "Brand New", price: 129999, ram: "12GB", rom: "512GB", camera: "200MP OIS", battery: "120W Charge" },
+      { id: 5, brand: "Vivo", name: "Vivo V30 5G (Studio Aura)", condition: "Brand New", price: 124999, ram: "12GB", rom: "256GB", camera: "50MP Dual", battery: "5000 mAh" },
+      { id: 6, brand: "Realme", name: "Realme 12 Pro+ 5G", condition: "Brand New", price: 139999, ram: "12GB", rom: "512GB", camera: "64MP Periscope", battery: "5000 mAh" },
+      { id: 7, brand: "Infinix", name: "Infinix Zero 30 5G", condition: "Brand New", price: 89999, ram: "12GB", rom: "256GB", camera: "108MP + 4K Vlog", battery: "5000 mAh" },
+      { id: 8, brand: "Tecno", name: "Tecno Camon 30 Pro", condition: "Brand New", price: 94999, ram: "12GB", rom: "512GB", camera: "50MP Sony IMX", battery: "5000 mAh" },
+      { id: 9, brand: "Samsung", name: "Galaxy S22 Ultra (Pre-Owned)", condition: "Certified Used", price: 168000, ram: "12GB", rom: "256GB", camera: "108MP 100x", battery: "5000 mAh" },
+      { id: 10, brand: "Xiaomi", name: "Redmi Note 12 (Pre-Owned)", condition: "Certified Used", price: 36500, ram: "6GB", rom: "128GB", camera: "50MP Triple", battery: "5000 mAh" }
+    ];
+
+    const brands = ["All", "Samsung", "Apple", "Xiaomi", "Vivo", "Realme", "Infinix", "Tecno"];
+    let currentBrand = "All";
+    let cart = {};
+    let kishtTenure = 6;
+
+    function money(num) {
+      return "PKR " + Number(num).toLocaleString("en-PK");
+    }
+
+    function initBrandTabs() {
+      const container = document.getElementById("brandTabs");
+      container.innerHTML = brands.map(b => `
+        <button onclick="setBrand('${b}')" class="px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${currentBrand === b ? 'bg-gradient-to-r from-red-600 to-rose-600 text-white shadow-md' : 'bg-slate-900 border border-slate-800 text-slate-400 hover:text-white'}">
+          ${b}
+        </button>
+      `).join("");
+    }
+
+    function setBrand(b) {
+      currentBrand = b;
+      initBrandTabs();
+      renderCatalog();
+    }
+
+    function renderCatalog() {
+      const query = document.getElementById("searchInput").value.toLowerCase();
+      const condition = document.getElementById("conditionFilter").value;
+      const sort = document.getElementById("sortFilter").value;
+
+      let list = products.filter(p =>
+        (currentBrand === "All" || p.brand === currentBrand) &&
+        (condition === "All" || p.condition === condition) &&
+        (p.name + " " + p.brand + " " + p.rom).toLowerCase().includes(query)
+      );
+
+      if (sort === "price-asc") list.sort((a,b) => a.price - b.price);
+      if (sort === "price-desc") list.sort((a,b) => b.price - a.price);
+
+      const grid = document.getElementById("productsGrid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-400">No matching phones found.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => `
+        <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5 flex flex-col justify-between hover:border-red-900/50 transition-all">
+          <div>
+            <div class="flex items-center justify-between text-xs text-slate-400 mb-2">
+              <span class="font-semibold text-slate-300">${p.brand}</span>
+              <span class="${p.condition === 'Brand New' ? 'text-red-400' : 'text-amber-400'}">${p.condition}</span>
+            </div>
+            <h3 class="font-bold text-white text-base">${p.name}</h3>
+            <div class="text-xs text-slate-400 mt-2 space-y-1">
+              <div>RAM/ROM: <span class="text-slate-200">${p.ram} / ${p.rom}</span></div>
+              <div>Camera: <span class="text-slate-200">${p.camera}</span></div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-slate-800 mt-4">
+            <div class="text-lg font-bold font-mono text-white">${money(p.price)}</div>
+            <div class="grid grid-cols-2 gap-2 mt-3">
+              <button onclick="addToCart(${p.id})" class="py-2 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white text-xs font-semibold">Add to Cart</button>
+              <button onclick="askPhoneWhatsApp(${p.id})" class="py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold">Ask WhatsApp</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function addToCart(id) {
+      cart[id] = (cart[id] || 0) + 1;
+      updateCartBadge();
+    }
+
+    function updateCartBadge() {
+      const count = Object.values(cart).reduce((a,b) => a+b, 0);
+      document.getElementById("cartCountBadge").textContent = count;
+    }
+
+    function openCart() {
+      document.getElementById("cartModal").classList.remove("hidden");
+      renderCartDrawer();
+    }
+    function closeCart() {
+      document.getElementById("cartModal").classList.add("hidden");
+    }
+
+    function renderCartDrawer() {
+      let total = 0;
+      const entries = Object.entries(cart);
+      const container = document.getElementById("cartItemsList");
+
+      if (!entries.length) {
+        container.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">Your cart is empty.</p>`;
+        document.getElementById("cartSubtotal").textContent = money(0);
+        return;
+      }
+
+      container.innerHTML = entries.map(([id, qty]) => {
+        const p = products.find(i => i.id === Number(id));
+        total += p.price * qty;
+        return `
+          <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 flex justify-between items-center text-xs">
+            <div>
+              <div class="font-bold text-white">${p.name}</div>
+              <div class="text-slate-400">${money(p.price)} × ${qty}</div>
+            </div>
+            <div class="flex items-center gap-1">
+              <button onclick="changeCartQty(${p.id}, -1)" class="px-2 py-1 bg-slate-800 text-white rounded">-</button>
+              <span class="px-1 text-white">${qty}</span>
+              <button onclick="changeCartQty(${p.id}, 1)" class="px-2 py-1 bg-slate-800 text-white rounded">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("cartSubtotal").textContent = money(total);
+    }
+
+    function changeCartQty(id, delta) {
+      cart[id] = (cart[id] || 0) + delta;
+      if (cart[id] <= 0) delete cart[id];
+      updateCartBadge();
+      renderCartDrawer();
+    }
+
+    function checkoutCart(e) {
+      e.preventDefault();
+      const name = document.getElementById("orderName").value;
+      const phone = document.getElementById("orderPhone").value;
+      const ful = document.getElementById("orderFulfillment").value;
+
+      let total = 0;
+      const lines = Object.entries(cart).map(([id, qty]) => {
+        const p = products.find(i => i.id === Number(id));
+        total += p.price * qty;
+        return `• ${p.name} x ${qty} = ${money(p.price * qty)}`;
+      }).join("\n");
+
+      const msg = `*NEW ORDER — A2Z Mobile Skardu*\n\nName: ${name}\nPhone: ${phone}\nMethod: ${ful}\n\n*Items:*\n${lines}\n\n*Total:* ${money(total)}\n\nAssalam-o-Alaikum, I would like to place this order with A2Z Mobile Skardu. Please confirm product availability and dispatch schedule. Thank you.`;
+      window.open(`https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function askPhoneWhatsApp(id) {
+      const p = products.find(i => i.id === id);
+      const msg = `Assalam-o-Alaikum, I am inquiring about the availability and price of *${p.name}* (${p.condition}, ${money(p.price)}) at A2Z Mobile Skardu. Could you please confirm if this device is currently in stock at your Ali Plaza showroom? Thank you.`;
+      window.open(`https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    function setTenure(m) {
+      kishtTenure = m;
+      [3, 6, 9, 12].forEach(num => {
+        const btn = document.getElementById("btnM" + num);
+        if (num === m) {
+          btn.className = "py-2.5 rounded-xl text-xs font-semibold border bg-gradient-to-r from-red-600 to-rose-600 text-white";
+        } else {
+          btn.className = "py-2.5 rounded-xl text-xs font-semibold border bg-slate-950 border-slate-800 text-slate-400";
+        }
+      });
+      calculateKisht();
+    }
+
+    function calculateKisht() {
+      const price = Number(document.getElementById("priceInput").value);
+      const pct = Number(document.getElementById("downInput").value);
+      const down = Math.round((price * pct) / 100);
+      const remaining = price - down;
+      const monthly = Math.ceil((remaining * (1 + 0.02 * kishtTenure)) / kishtTenure);
+
+      document.getElementById("priceDisplay").textContent = money(price);
+      document.getElementById("downPctDisplay").textContent = pct + "%";
+      document.getElementById("downAmountDisplay").textContent = money(down);
+      document.getElementById("financedDisplay").textContent = money(remaining);
+      document.getElementById("monthlyDisplay").textContent = money(monthly) + " / mo";
+    }
+
+    function applyKishtWhatsApp() {
+      const price = Number(document.getElementById("priceInput").value);
+      const pct = Number(document.getElementById("downInput").value);
+      const down = Math.round((price * pct) / 100);
+      const remaining = price - down;
+      const monthly = Math.ceil((remaining * (1 + 0.02 * kishtTenure)) / kishtTenure);
+
+      const msg = `*A2Z Mobile Skardu — Installment Application*\n\nPrice: ${money(price)}\nDown Payment: ${money(down)} (${pct}%)\nFinanced: ${money(remaining)}\nTenure: ${kishtTenure} Months\nMonthly Kisht: ${money(monthly)}\n\nAssalam-o-Alaikum, I would like to inquire about this installment plan at A2Z Mobile Skardu. Please guide me on the required CNIC documentation and approval timeline. Thank you.`;
+      window.open(`https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    initBrandTabs();
+    renderCatalog();
+    calculateKisht();
+  </script>
+</body>
+</html>

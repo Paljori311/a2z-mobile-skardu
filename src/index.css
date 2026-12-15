@@ -1,0 +1,296 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(239, 68, 68, 0.6);
+}
+
+/* --------------------------------------------------------------------------
+   A2Z Mobile Skardu — visual refinement layer
+   Presentation-only overrides: existing React state, handlers and data flow
+   are intentionally left unchanged.
+   -------------------------------------------------------------------------- */
+:root {
+  --a2z-accent: #e23a43;
+  --a2z-accent-strong: #c92335;
+  --a2z-radius-card: 1.25rem;
+  --a2z-shadow-card: 0 18px 48px rgba(0, 0, 0, 0.22);
+}
+
+html {
+  scroll-padding-top: 6.5rem;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: #080b11;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+:where(button, a, input, select, textarea):focus-visible {
+  outline: 3px solid rgba(248, 92, 103, 0.8);
+  outline-offset: 3px;
+}
+
+button:not(:disabled) {
+  transition-property: color, background-color, border-color, box-shadow, transform;
+  transition-duration: 180ms;
+  transition-timing-function: ease-out;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+/* Header: quieter chrome, stronger brand/action hierarchy. */
+header.sticky {
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+}
+
+header.sticky > div {
+  min-height: 4.75rem;
+}
+
+/* Hero: more editorial spacing and a cleaner image frame. */
+#home {
+  isolation: isolate;
+  background-image:
+    radial-gradient(ellipse at 82% 18%, rgba(190, 35, 52, 0.13), transparent 36%),
+    radial-gradient(ellipse at 8% 78%, rgba(30, 64, 100, 0.10), transparent 34%);
+}
+
+#home h1 {
+  max-width: 14ch;
+  letter-spacing: -0.055em;
+  line-height: 1.035;
+  text-wrap: balance;
+}
+
+#home p {
+  text-wrap: pretty;
+}
+
+#home img {
+  display: block;
+  object-position: center;
+}
+
+#home .rounded-3xl {
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.34);
+}
+
+#home .grid.grid-cols-2 > div {
+  min-height: 8.25rem;
+  transition: border-color 180ms ease, transform 180ms ease, background-color 180ms ease;
+}
+
+#home .grid.grid-cols-2 > div:hover {
+  transform: translateY(-2px);
+}
+
+/* Section rhythm and product presentation. */
+#smartphones,
+#accessories,
+#installments,
+#services,
+#about {
+  scroll-margin-top: 6rem;
+}
+
+#smartphones h2,
+#accessories h2,
+#installments h2,
+#services h2,
+#about h2 {
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+#smartphones article,
+#accessories article {
+  border-radius: var(--a2z-radius-card);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+  transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+}
+
+#smartphones article:hover,
+#accessories article:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--a2z-shadow-card);
+}
+
+#smartphones article img,
+#accessories article img {
+  transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1), opacity 250ms ease;
+}
+
+#smartphones input,
+#smartphones select,
+#accessories input,
+#accessories select,
+#about input,
+#about textarea {
+  min-height: 2.75rem;
+  border-radius: 0.8rem;
+}
+
+#smartphones input:focus,
+#smartphones select:focus,
+#accessories input:focus,
+#accessories select:focus,
+#about input:focus,
+#about textarea:focus {
+  outline: none;
+  border-color: var(--a2z-accent);
+  box-shadow: 0 0 0 3px rgba(226, 58, 67, 0.14);
+}
+
+/* Consistent surface treatment for informational panels. */
+#installments article,
+#services article,
+#about article {
+  border-radius: var(--a2z-radius-card);
+}
+
+/* Floating contact action remains visible without covering key controls. */
+[aria-label*="WhatsApp"],
+[title*="WhatsApp"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Responsive refinements: preserve the existing component breakpoints. */
+@media (max-width: 1023px) {
+  #home h1 {
+    max-width: 16ch;
+  }
+
+  #home .grid.grid-cols-2 > div {
+    min-height: 7.75rem;
+  }
+}
+
+@media (max-width: 639px) {
+  html {
+    scroll-padding-top: 5.25rem;
+  }
+
+  header.sticky > div {
+    min-height: 4.25rem;
+  }
+
+  #home {
+    padding-top: 2rem;
+    padding-bottom: 3.5rem;
+  }
+
+  #home h1 {
+    max-width: 12ch;
+    font-size: clamp(2.35rem, 10.5vw, 3.35rem);
+    line-height: 1.04;
+  }
+
+  #home .flex.flex-wrap.items-center.gap-3 > a,
+  #home .flex.flex-wrap.items-center.gap-3 > button {
+    min-height: 3rem;
+    justify-content: center;
+  }
+
+  #home .grid.grid-cols-3 {
+    gap: 0.65rem;
+  }
+
+  #home .grid.grid-cols-3 > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #home .grid.grid-cols-3 > div > span:first-child {
+    font-size: 0.78rem;
+    line-height: 1.25;
+  }
+
+  #home .grid.grid-cols-2 > div {
+    min-height: 8rem;
+    padding: 0.9rem;
+  }
+
+  #smartphones,
+  #accessories,
+  #installments,
+  #services,
+  #about {
+    scroll-margin-top: 5rem;
+  }
+
+  #smartphones,
+  #accessories,
+  #installments,
+  #services,
+  #about {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  #smartphones article,
+  #accessories article {
+    border-radius: 1.1rem;
+  }
+
+  /* Keep long search prompts readable and prevent narrow-screen overflow. */
+  #smartphones input,
+  #smartphones select,
+  #accessories input,
+  #accessories select {
+    min-width: 0;
+    width: 100%;
+    font-size: 0.82rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

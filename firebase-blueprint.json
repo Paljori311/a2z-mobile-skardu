@@ -1,0 +1,252 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A smartphone or accessory listed in the catalog",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "brand": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "price": {
+          "type": "number"
+        },
+        "originalPrice": {
+          "type": "number"
+        },
+        "condition": {
+          "type": "string",
+          "enum": [
+            "New",
+            "Used"
+          ]
+        },
+        "storage": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "ram": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "battery": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "camera": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "stockStatus": {
+          "type": "string",
+          "enum": [
+            "In Stock",
+            "Limited Stock",
+            "Out of Stock"
+          ]
+        },
+        "stockCount": {
+          "type": "number"
+        },
+        "image": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "isFeatured": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string"
+        },
+        "updatedAt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "brand",
+        "price",
+        "condition",
+        "stockStatus"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer purchase order placed directly through website",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "orderNumber": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "customerName": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "customerPhone": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "customerEmail": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "city": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "deliveryAddress": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "paymentMethod": {
+          "type": "string",
+          "enum": [
+            "cod",
+            "easypaisa",
+            "jazzcash",
+            "pickup"
+          ]
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "verified",
+            "paid",
+            "failed"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "pending",
+            "confirmed",
+            "shipped",
+            "delivered",
+            "cancelled"
+          ]
+        },
+        "totalAmount": {
+          "type": "number"
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "createdAt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "customerName",
+        "customerPhone",
+        "city",
+        "deliveryAddress",
+        "paymentMethod",
+        "status",
+        "totalAmount"
+      ]
+    },
+    "Announcement": {
+      "title": "Announcement",
+      "description": "Store ticker announcements and offers",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "tag": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "active": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "active"
+      ]
+    },
+    "StoreSettings": {
+      "title": "StoreSettings",
+      "description": "Store contact, payment and admin configuration",
+      "type": "object",
+      "properties": {
+        "storeName": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "whatsappNumber": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "contactPhone": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "address": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "easypaisaDetails": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "jazzcashDetails": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "bankDetails": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": "Product",
+      "description": "Phone and accessories product catalog"
+    },
+    "/orders/{orderId}": {
+      "schema": "Order",
+      "description": "Direct customer checkout orders"
+    },
+    "/announcements/{announcementId}": {
+      "schema": "Announcement",
+      "description": "Store ticker announcements"
+    },
+    "/settings/{settingId}": {
+      "schema": "StoreSettings",
+      "description": "Global store configuration and payment details"
+    }
+  }
+}

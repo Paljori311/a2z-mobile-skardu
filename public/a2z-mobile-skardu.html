@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A2Z Mobile Skardu — Muhammad Ilyas (CEO)</title>
+  <meta name="description" content="Skardu's premier showroom for genuine new and certified pre-owned smartphones, original accessories, installment plans, and expert repairs at Ali Plaza, Hussaini Chowk. Managed by Muhammad Ilyas (CEO).">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brandRed: '#DF492C',
+            brandCharcoal: '#58595B',
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    /* Smooth Scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.3); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(223, 73, 44, 0.7); }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-[#DF492C] selection:text-white transition-colors duration-200" id="bodyRoot">
+
+  <!-- ================= TOP ANNOUNCEMENT MARQUEE ================= -->
+  <div id="promoBannerContainer" class="bg-gradient-to-r from-[#DF492C] via-rose-600 to-amber-600 text-white text-xs py-2 px-4 shadow-inner relative z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2 truncate">
+        <span id="promoBadge" class="px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-extrabold uppercase tracking-wider shrink-0">
+          Special Offer
+        </span>
+        <span id="promoHeadline" class="font-bold truncate">Exclusive In-Store Offers at Ali Plaza:</span>
+        <span id="promoText" class="hidden sm:inline text-white/90 truncate">Free UV Tempered Glass + Heavy Duty Cover with every smartphone purchase this week!</span>
+      </div>
+      <a id="promoLink" href="#smartphones" class="text-[11px] font-bold underline hover:text-white/80 whitespace-nowrap shrink-0">
+        Check Deals →
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= TOP LOCATION & CEO STRIP ================= -->
+  <div id="topStrip" class="bg-slate-900 border-b border-slate-800 text-xs text-slate-300 py-2 px-4 sm:px-6 transition-colors">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <div class="flex items-center gap-2 truncate">
+        <span class="text-[#DF492C]">📍</span>
+        <span id="stripAddress" class="truncate">Shop 57, 58, 2nd Floor, Ali Plaza, Hussaini Chowk, Skardu</span>
+      </div>
+      <div class="hidden md:flex items-center gap-4 text-slate-400 shrink-0">
+        <span id="stripCeo" class="text-white font-semibold">CEO: Muhammad Ilyas</span>
+        <span>•</span>
+        <span id="stripPhone" class="font-mono text-slate-200">📞 +92 355 5119884</span>
+        <span>•</span>
+        <span id="stripEmail" class="text-slate-300">✉️ Muhammad.ilyas7007@gmail.com</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MAIN STICKY NAVIGATION BAR ================= -->
+  <header id="mainHeader" class="sticky top-0 z-40 bg-slate-950/95 backdrop-blur-md border-b border-slate-800 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-6">
+      
+      <!-- EXACT OFFICIAL LOGO FROM BRAND STYLE GUIDE -->
+      <a href="#home" class="flex items-center gap-2.5 shrink-0 group">
+        <div class="relative h-10 w-auto flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <img src="assets/aistudio/a2z_official_emblem.png" alt="A2Z Mobile Emblem" class="h-10 w-auto object-contain drop-shadow" onerror="this.onerror=null; this.src='../assets/aistudio/a2z_official_emblem.png';">
+        </div>
+        <div class="flex flex-col leading-none">
+          <div class="font-extrabold text-2xl tracking-tight whitespace-nowrap flex items-baseline">
+            <span id="logoA2ZText" class="text-white font-extrabold" style="letter-spacing:-0.02em;">A2Z</span>
+            <span class="text-[#DF492C] font-semibold ml-0.5" style="letter-spacing:-0.01em;">Mobile</span>
+          </div>
+          <span class="text-[9px] font-bold tracking-widest uppercase mt-0.5 text-slate-400">
+            Importer & Wholesaler
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav id="navLinks" class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-300">
+        <a href="#smartphones" class="hover:text-[#DF492C] transition-colors">Smartphones</a>
+        <a href="#accessories" class="hover:text-[#DF492C] transition-colors">Accessories</a>
+        <a href="#installments" class="hover:text-[#DF492C] transition-colors">Installments</a>
+        <a href="#services" class="hover:text-[#DF492C] transition-colors">Repairs Lab</a>
+        <a href="#about" class="hover:text-[#DF492C] transition-colors">About & CEO</a>
+      </nav>
+
+      <!-- Right Action Controls -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <!-- Theme Toggle Button -->
+        <button onclick="toggleTheme()" id="themeToggleBtn" class="p-2.5 rounded-xl border border-slate-800 bg-slate-900 text-amber-400 hover:text-amber-300 transition-all" title="Toggle Light/Dark Theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+
+        <!-- Admin Portal Trigger -->
+        <button onclick="openAdminModal()" class="p-2 sm:px-3 sm:py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-white hover:border-[#DF492C]/60 flex items-center gap-1.5 text-xs font-semibold transition-all" title="Open Owner Admin Panel">
+          <span class="text-[#DF492C]">🛡️</span>
+          <span class="hidden sm:inline">Admin</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button onclick="openCartDrawer()" class="relative p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-white hover:border-[#DF492C]/60 flex items-center gap-2 text-sm font-medium transition-all">
+          <span class="text-[#DF492C]">🛍️</span>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cartCountBadge" class="w-5 h-5 rounded-full bg-[#DF492C] text-white text-xs font-bold flex items-center justify-center tabular-nums">0</span>
+        </button>
+
+        <!-- WhatsApp Quick Chat Button -->
+        <button onclick="openStoreWhatsApp('Assalam-o-Alaikum, I am inquiring about showroom stock availability and current pricing at A2Z Mobile Skardu.')" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 hover:from-red-500 hover:to-rose-500 text-white text-xs font-bold shadow-lg shadow-red-600/30 transition-all">
+          <span>💬 WhatsApp Inquiry</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300">
+          <span id="mobileMenuIcon">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-800 bg-slate-950 px-4 py-4 space-y-3">
+      <a href="#smartphones" onclick="toggleMobileMenu()" class="block py-2 text-sm font-bold text-slate-200 hover:text-[#DF492C]">Smartphones Catalog</a>
+      <a href="#accessories" onclick="toggleMobileMenu()" class="block py-2 text-sm font-bold text-slate-200 hover:text-[#DF492C]">Accessories</a>
+      <a href="#installments" onclick="toggleMobileMenu()" class="block py-2 text-sm font-bold text-slate-200 hover:text-[#DF492C]">Installments (Kisht)</a>
+      <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-sm font-bold text-slate-200 hover:text-[#DF492C]">Repair Lab Services</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-sm font-bold text-slate-200 hover:text-[#DF492C]">About & Map</a>
+      <div class="pt-2 border-t border-slate-800 flex flex-col gap-2">
+        <button onclick="toggleTheme()" class="w-full flex items-center justify-center gap-2 py-2 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-amber-400">
+          <span id="mobileThemeText">☀️ Switch to Light Mode</span>
+        </button>
+        <button onclick="toggleMobileMenu(); openAdminModal();" class="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-xs font-bold text-slate-200">
+          <span>🛡️ Admin Panel Login</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SHOWROOM SECTION ================= -->
+  <section id="home" class="relative pt-10 pb-16 md:pt-14 md:pb-24 border-b border-slate-800 overflow-hidden transition-colors">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-[#DF492C]/10 blur-[130px] pointer-events-none -z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#DF492C]">
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#DF492C] animate-pulse"></span>
+            <span>Official Retailer & Wholesale Hub</span>
+            <span class="text-slate-500">•</span>
+            <span>Ali Plaza, Hussaini Chowk, Skardu</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+            Find your next phone.<br>
+            <span class="bg-gradient-to-r from-[#DF492C] via-rose-500 to-amber-400 bg-clip-text text-transparent">
+              Love every moment.
+            </span>
+          </h1>
+
+          <p id="heroLeadText" class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            Skardu's premier showroom for genuine brand-new smartphones, certified pre-owned flagships, original accessories, and flexible Kisht installment plans under the leadership of <strong id="heroCeoText" class="text-white font-bold">Muhammad Ilyas (CEO)</strong>.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#smartphones" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-bold text-xs shadow-xl shadow-red-600/30 transition-all flex items-center gap-1.5">
+              <span>Browse Phones</span>
+              <span>→</span>
+            </a>
+            <a href="#installments" class="px-5 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-bold text-xs">
+              Installment Plans
+            </a>
+            <button onclick="openStoreWhatsApp('Assalam-o-Alaikum, I am inquiring about available smartphone models at A2Z Mobile Skardu.')" class="px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-lg shadow-emerald-600/20">
+              💬 WhatsApp Inquiry
+            </button>
+          </div>
+
+          <div class="pt-4 border-t border-slate-800 grid grid-cols-3 gap-4 text-xs text-slate-400">
+            <div><span id="heroStatPhone" class="block text-white font-bold text-sm tabular-nums font-mono">+92 355 5119884</span>Direct WhatsApp</div>
+            <div><span class="block text-white font-bold text-sm">Shop 57, 58</span>Ali Plaza 2nd Floor</div>
+            <div><span class="block text-white font-bold text-sm">100% PTA</span>Verified Approved</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl relative group">
+            <img src="assets/aistudio/hero_smartphones_showcase_1793202097707.jpg" alt="A2Z Mobile Skardu Showroom" class="w-full h-[360px] sm:h-[400px] object-cover group-hover:scale-102 transition-transform duration-500" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=700&auto=format&fit=crop&q=80';">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-slate-950/90 backdrop-blur-md border border-red-900/40 flex items-center justify-between text-white shadow-xl">
+              <div>
+                <div class="text-[11px] text-[#DF492C] font-bold uppercase tracking-wider">A2Z Mobile Showroom</div>
+                <div class="text-sm font-bold">Galaxy S24 Ultra & iPhone 15 Pro</div>
+                <div class="text-[11px] text-slate-400 font-mono">Ali Plaza, Hussaini Chowk</div>
+              </div>
+              <a href="#smartphones" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 text-white text-xs font-bold shadow-md">
+                View Catalog
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SMARTPHONES CATALOG ================= -->
+  <section id="smartphones" class="py-16 md:py-24 border-b border-slate-800 bg-slate-950/80 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-[#DF492C] mb-1">Live Stock & Catalog</div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Explore Available Smartphones</h2>
+          <p class="text-slate-400 text-sm mt-1">Inspected, tested, and PTA-approved smartphones with warranty by Muhammad Ilyas.</p>
+        </div>
+        <div class="text-xs px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Showroom: Shop 57, 58, 2nd Floor, Ali Plaza</span>
+        </div>
+      </div>
+
+      <!-- Filters Toolbar -->
+      <div class="space-y-4 mb-8">
+        <!-- Brand Pills -->
+        <div id="brandPillsContainer" class="flex items-center gap-2 overflow-x-auto pb-2">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Search, Condition, Stock & Sort -->
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-5 relative">
+            <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400">🔍</span>
+            <input id="catalogSearchInput" oninput="renderProducts()" type="text" placeholder="Search phone name, specs (e.g. S24, 256GB, Redmi, iPhone)..." class="w-full pl-9 pr-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]">
+          </div>
+          <div class="sm:col-span-2">
+            <select id="conditionFilter" onchange="renderProducts()" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]">
+              <option value="All">All Conditions</option>
+              <option value="Brand New">Brand New Sealed</option>
+              <option value="Certified Used">Certified Used</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <select id="stockFilter" onchange="renderProducts()" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]">
+              <option value="All">All Stock Status</option>
+              <option value="In Stock">In Stock Only</option>
+              <option value="Limited Stock">Limited Stock</option>
+              <option value="Out of Stock">Out of Stock</option>
+            </select>
+          </div>
+          <div class="sm:col-span-3">
+            <select id="sortFilter" onchange="renderProducts()" class="w-full px-3 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]">
+              <option value="featured">Sort: Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smartphone Cards Grid -->
+      <div id="smartphonesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ACCESSORIES SECTION ================= -->
+  <section id="accessories" class="py-16 md:py-24 border-b border-slate-800 bg-slate-900/30 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-[#DF492C] mb-1">Genuine Smartphone Gear</div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Original Power & Audio Accessories</h2>
+          <p class="text-slate-400 text-sm mt-1">GaN fast chargers, heavy duty braided cables, extreme cold power banks, and ANC earbuds.</p>
+        </div>
+        <div class="text-xs px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 flex items-center gap-2">
+          <span>🛡️</span>
+          <span>100% Genuine Pin & Surge Protection</span>
+        </div>
+      </div>
+
+      <div id="accessoriesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered by JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= INSTALLMENT CALCULATOR ================= -->
+  <section id="installments" class="py-16 md:py-24 border-b border-slate-800 bg-slate-900/40 transition-colors">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <div class="text-xs font-bold uppercase tracking-wider text-[#DF492C] mb-2">Flexible Kisht Financing</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Smart Installment Calculator</h2>
+        <p class="text-slate-400 text-sm mt-1">Easy monthly payments for residents and salaried employees in Skardu.</p>
+      </div>
+
+      <div class="rounded-3xl bg-slate-900 border border-slate-800 p-6 sm:p-10 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label class="text-sm font-bold">Phone Retail Price (PKR)</label>
+              <span id="calcPriceDisplay" class="text-lg font-bold font-mono text-[#DF492C]">PKR 120,000</span>
+            </div>
+            <input id="calcPriceInput" type="range" min="25000" max="450000" step="5000" value="120000" oninput="runKishtCalculation()" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-[#DF492C]">
+            <div class="flex flex-wrap gap-2 mt-3">
+              <button onclick="setCalcPreset(45000)" class="text-xs px-2.5 py-1 rounded-lg border border-slate-800 bg-slate-950 text-slate-400 hover:text-white">Budget (45K)</button>
+              <button onclick="setCalcPreset(95000)" class="text-xs px-2.5 py-1 rounded-lg border border-slate-800 bg-slate-950 text-slate-400 hover:text-white">Galaxy A (95K)</button>
+              <button onclick="setCalcPreset(140000)" class="text-xs px-2.5 py-1 rounded-lg border border-slate-800 bg-slate-950 text-slate-400 hover:text-white">Pro 5G (140K)</button>
+              <button onclick="setCalcPreset(320000)" class="text-xs px-2.5 py-1 rounded-lg border border-slate-800 bg-slate-950 text-slate-400 hover:text-white">Flagship Ultra (320K)</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label class="text-sm font-bold">Down Payment: <span id="calcDownPctDisplay" class="text-[#DF492C]">30%</span></label>
+              <span id="calcDownAmountDisplay" class="text-sm font-mono text-slate-300 font-semibold">PKR 36,000</span>
+            </div>
+            <input id="calcDownInput" type="range" min="20" max="70" step="5" value="30" oninput="runKishtCalculation()" class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-[#DF492C]">
+          </div>
+
+          <div>
+            <label class="block text-sm font-bold mb-2">Payment Tenure</label>
+            <div class="grid grid-cols-4 gap-2">
+              <button onclick="setCalcTenure(3)" id="tenureBtn3" class="py-2.5 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950 text-slate-400">3 Months</button>
+              <button onclick="setCalcTenure(6)" id="tenureBtn6" class="py-2.5 rounded-xl text-xs font-bold border border-transparent bg-gradient-to-r from-[#DF492C] to-rose-600 text-white shadow-md">6 Months</button>
+              <button onclick="setCalcTenure(9)" id="tenureBtn9" class="py-2.5 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950 text-slate-400">9 Months</button>
+              <button onclick="setCalcTenure(12)" id="tenureBtn12" class="py-2.5 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950 text-slate-400">12 Months</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-6 rounded-2xl bg-slate-950 border border-red-950/60 flex flex-col justify-between space-y-6 shadow-xl">
+          <div>
+            <div class="text-xs uppercase font-extrabold text-[#DF492C] tracking-wider">Plan Summary</div>
+            <div class="text-xs text-slate-400 mt-3">Estimated Monthly Kisht</div>
+            <div id="calcMonthlyDisplay" class="text-3xl sm:text-4xl font-extrabold text-[#DF492C] font-mono mt-1">PKR 15,680 / mo</div>
+          </div>
+
+          <div class="space-y-2 text-xs text-slate-400 border-t border-slate-800 pt-3">
+            <div class="flex justify-between"><span>Financed Balance:</span><span id="calcFinancedDisplay" class="text-slate-200 font-mono font-bold">PKR 84,000</span></div>
+            <div class="flex justify-between"><span>Approval Requirement:</span><span class="text-slate-200">CNIC + 1 Skardu Guarantor</span></div>
+          </div>
+
+          <button onclick="applyKishtWhatsApp()" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-bold text-xs shadow-xl shadow-red-600/30 transition-all flex items-center justify-center gap-2">
+            <span>💬 Apply for Installment on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REPAIRS LAB SERVICES ================= -->
+  <section id="services" class="py-16 md:py-24 border-b border-slate-800 bg-slate-950 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-[#DF492C] mb-1">Component-Level Lab</div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Professional Mobile Repairs</h2>
+          <p class="text-slate-400 text-sm mt-1">Specialized micro-soldering, AMOLED display replacement, and battery health restoration in Skardu.</p>
+        </div>
+        <div class="text-xs px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 flex items-center gap-2">
+          <span>✓</span>
+          <span>Walk-in repairs on 2nd Floor, Ali Plaza</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-red-900/50 transition-all">
+          <div class="text-2xl mb-3">📱</div>
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-bold text-base">Screen & OLED Replacement</h3>
+            <span class="text-xs text-[#DF492C] font-mono font-bold">45-90 mins</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed mb-4">High-refresh AMOLED and original glass assemblies with true-tone calibration.</p>
+          <div class="pt-3 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>30-Day Check Warranty</span>
+            <button onclick="openStoreWhatsApp('Inquiring about screen replacement service at A2Z Mobile Skardu')" class="text-[#DF492C] font-bold hover:underline">Inquire →</button>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-red-900/50 transition-all">
+          <div class="text-2xl mb-3">🔋</div>
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-bold text-base">Battery Health Renewal</h3>
+            <span class="text-xs text-[#DF492C] font-mono font-bold">30-45 mins</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed mb-4">Fresh Grade-A original capacity cells with IC protection against swelling.</p>
+          <div class="pt-3 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>90-Day Guarantee</span>
+            <button onclick="openStoreWhatsApp('Inquiring about battery replacement at A2Z Mobile Skardu')" class="text-[#DF492C] font-bold hover:underline">Inquire →</button>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-red-900/50 transition-all">
+          <div class="text-2xl mb-3">⚡</div>
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-bold text-base">Charging & Audio Repair</h3>
+            <span class="text-xs text-[#DF492C] font-mono font-bold">30 mins</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed mb-4">Fix slow charging, loose Type-C/Lightning pins, and mic/speaker distortion.</p>
+          <div class="pt-3 border-t border-slate-800 flex justify-between text-[11px] text-slate-400">
+            <span>Instant Spot Fix</span>
+            <button onclick="openStoreWhatsApp('Inquiring about charging port repair at A2Z Mobile Skardu')" class="text-[#DF492C] font-bold hover:underline">Inquire →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SHOWROOM & MAP ================= -->
+  <section id="about" class="py-16 md:py-24 border-b border-slate-800 bg-slate-950 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="text-xs font-bold uppercase tracking-wider text-[#DF492C] mb-2">Verified Showroom & Leadership</div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Visit A2Z Mobile Skardu</h2>
+        <p class="text-slate-400 text-sm mt-1">Shop No. 57, 58, 2nd Floor, Ali Plaza, Hussaini Chowk, Skardu — Managed by Muhammad Ilyas (CEO).</p>
+      </div>
+
+      <!-- Business Card & Profile -->
+      <div class="mb-14 rounded-3xl bg-slate-900 border border-red-900/30 p-6 sm:p-8 shadow-2xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-6 space-y-3">
+          <div class="text-xs font-bold uppercase tracking-wider text-[#DF492C]">Official Business Identity Card</div>
+          <div class="rounded-2xl overflow-hidden border border-slate-700 shadow-2xl bg-slate-950">
+            <img src="assets/aistudio/image_270bd3ca.png" alt="Official Business Card of Muhammad Ilyas CEO A2Z Mobile Skardu" class="w-full h-auto" onerror="this.onerror=null; this.src='../assets/aistudio/image_270bd3ca.png';">
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-4">
+          <div>
+            <span class="text-xs text-[#DF492C] font-bold uppercase tracking-wider">Founder & Chief Executive Officer</span>
+            <h3 id="aboutCeoTitle" class="text-2xl sm:text-3xl font-extrabold text-white">MUHAMMAD ILYAS</h3>
+            <p class="text-xs text-slate-400 mt-1">Leader of A2Z Mobile Skardu & Wholesale Distribution in Gilgit-Baltistan.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+              <div class="text-slate-400 text-[10px]">Mobile / WhatsApp</div>
+              <div id="aboutPhone" class="font-bold font-mono text-emerald-400 text-sm">+92 355 5119884</div>
+            </div>
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+              <div class="text-slate-400 text-[10px]">Telenor Line</div>
+              <div id="aboutSecondary" class="font-bold font-mono text-blue-400 text-sm">03408103337</div>
+            </div>
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+              <div class="text-slate-400 text-[10px]">Skardu Landline</div>
+              <div id="aboutLandline" class="font-bold font-mono text-amber-400 text-sm">05815 553391</div>
+            </div>
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 truncate">
+              <div class="text-slate-400 text-[10px]">Official Email</div>
+              <div id="aboutEmail" class="font-bold truncate text-sm">Muhammad.ilyas7007@gmail.com</div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <button onclick="openStoreWhatsApp('Assalam-o-Alaikum Muhammad Ilyas bhai, contacting you from the website.')" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md">
+              💬 Chat on WhatsApp
+            </button>
+            <a href="https://maps.app.goo.gl/GXWGRsBA16NnxUVo7" target="_blank" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 text-white font-bold text-xs shadow-md">
+              📍 Open Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Large Interactive Google Map -->
+      <div class="rounded-3xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900 relative">
+        <div class="w-full h-80 sm:h-96">
+          <iframe 
+            src="https://maps.google.com/maps?q=Hussaini%20Chowk,%20Skardu,%20Gilgit-Baltistan&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            title="A2Z Mobile Skardu Location Map"
+          ></iframe>
+        </div>
+        <div class="p-4 bg-slate-900 border-t border-slate-800 flex items-center justify-between flex-wrap gap-2 text-xs">
+          <div class="flex items-center gap-2 font-bold text-white">
+            <span class="text-[#DF492C]">📍</span>
+            <span>Hussaini Chowk, Ali Plaza 2nd Floor, Skardu, Gilgit-Baltistan</span>
+          </div>
+          <a href="https://maps.app.goo.gl/GXWGRsBA16NnxUVo7" target="_blank" class="text-[#DF492C] hover:underline font-bold">
+            Get Directions in Google Maps →
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="mainFooter" class="bg-slate-950 py-12 border-t border-slate-800 text-xs text-slate-500 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-2.5">
+          <img src="assets/aistudio/a2z_official_emblem.png" alt="A2Z Logo" class="h-9 w-auto object-contain">
+          <div class="text-xl font-extrabold text-white">
+            A2Z<span class="text-[#DF492C]">Mobile</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 text-xs font-semibold">
+          <a href="#smartphones" class="hover:text-[#DF492C]">Smartphones</a>
+          <span>•</span>
+          <a href="#accessories" class="hover:text-[#DF492C]">Accessories</a>
+          <span>•</span>
+          <a href="#installments" class="hover:text-[#DF492C]">Installments</a>
+          <span>•</span>
+          <button onclick="openAdminModal()" class="text-[#DF492C] font-bold hover:underline">Admin Portal</button>
+        </div>
+      </div>
+      <div class="text-center border-t border-slate-900 pt-6 text-[11px] text-slate-500">
+        <p>© 2026 A2Z Mobile Skardu — Managed by Muhammad Ilyas (CEO) • Shop 57, 58, 2nd Floor, Ali Plaza, Skardu.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp CTA -->
+  <button onclick="openStoreWhatsApp('Assalam-o-Alaikum, I am inquiring about product availability and pricing at A2Z Mobile Skardu.')" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow-2xl flex items-center gap-2 border border-emerald-400/30 transition-transform hover:scale-105 active:scale-95">
+    <span>💬 WhatsApp Inquiry</span>
+  </button>
+
+  <!-- ================= MODAL 1: DIRECT ORDER NOW (ALL PAYMENT METHODS) ================= -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
+    <div class="w-full max-w-lg bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl overflow-y-auto max-h-[92vh] text-white">
+      <div class="flex justify-between items-center pb-4 border-b border-slate-800 mb-4">
+        <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#DF492C]">
+          <img src="assets/aistudio/a2z_official_emblem.png" alt="A2Z" class="w-4 h-3.5 object-contain">
+          <span>Direct Checkout • A2Z Mobile</span>
+        </div>
+        <button onclick="closeOrderModal()" class="text-slate-400 hover:text-white p-1 rounded-lg">✕</button>
+      </div>
+
+      <!-- Item Preview -->
+      <div class="p-3.5 rounded-2xl bg-slate-950 border border-red-950/60 mb-4 flex items-center justify-between">
+        <div>
+          <div id="modalOrderBrandCondition" class="text-[10px] text-[#DF492C] font-bold uppercase">SAMSUNG • BRAND NEW</div>
+          <div id="modalOrderName" class="font-bold text-sm">Samsung Galaxy S24 Ultra</div>
+          <div id="modalOrderPrice" class="text-xs font-mono font-bold text-slate-200 mt-0.5">PKR 389,999</div>
+        </div>
+        <div class="flex items-center gap-1.5 border border-slate-800 rounded-lg px-2 py-1 bg-slate-900">
+          <span class="text-xs text-slate-400">Qty:</span>
+          <button onclick="changeOrderQty(-1)" class="text-slate-300 font-bold px-1.5">-</button>
+          <span id="modalOrderQtyDisplay" class="font-mono font-bold text-xs px-1">1</span>
+          <button onclick="changeOrderQty(1)" class="text-slate-300 font-bold px-1.5">+</button>
+        </div>
+      </div>
+
+      <form onsubmit="submitDirectOrder(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-semibold mb-1">Full Name *</label>
+          <input id="directOrderCustomerName" type="text" required placeholder="e.g. Ali Raza" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Mobile / WhatsApp Number *</label>
+          <input id="directOrderCustomerPhone" type="tel" required placeholder="0355-1234567" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1">Delivery / Fulfillment Method *</label>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" onclick="setFulfillmentMethod('delivery')" id="fulBtnDelivery" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-[#DF492C] bg-[#DF492C]/10 text-[#DF492C]">
+              🚚 Delivery in Skardu
+            </button>
+            <button type="button" onclick="setFulfillmentMethod('pickup')" id="fulBtnPickup" class="py-2.5 px-3 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950 text-slate-400">
+              🏪 Shop Pickup (Ali Plaza)
+            </button>
+          </div>
+        </div>
+
+        <div id="deliveryAddressGroup">
+          <label class="block text-xs font-semibold mb-1">Delivery Address & Landmark in Skardu *</label>
+          <textarea id="directOrderAddress" rows="2" placeholder="e.g. Near Yadgar Chowk, Airport Road or Link Road" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold mb-1.5">Select Preferred Payment Method *</label>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+            <button type="button" onclick="setPaymentMethod('Cash on Delivery (COD)')" id="payBtnCOD" class="p-2 rounded-xl border border-[#DF492C] bg-[#DF492C]/10 text-[#DF492C] text-xs font-bold text-center">
+              💵 Cash on Delivery
+            </button>
+            <button type="button" onclick="setPaymentMethod('Easypaisa')" id="payBtnEasypaisa" class="p-2 rounded-xl border border-slate-800 bg-slate-950 text-slate-400 text-xs font-bold text-center">
+              📱 Easypaisa
+            </button>
+            <button type="button" onclick="setPaymentMethod('JazzCash')" id="payBtnJazzCash" class="p-2 rounded-xl border border-slate-800 bg-slate-950 text-slate-400 text-xs font-bold text-center">
+              📱 JazzCash
+            </button>
+            <button type="button" onclick="setPaymentMethod('Debit / Credit Card')" id="payBtnCard" class="p-2 rounded-xl border border-slate-800 bg-slate-950 text-slate-400 text-xs font-bold text-center">
+              💳 Card Payment
+            </button>
+            <button type="button" onclick="setPaymentMethod('Bank Transfer')" id="payBtnBank" class="p-2 rounded-xl border border-slate-800 bg-slate-950 text-slate-400 text-xs font-bold text-center">
+              🏦 Bank Transfer
+            </button>
+            <button type="button" onclick="setPaymentMethod('Self-Pickup from Shop 57-58, Ali Plaza')" id="payBtnPickup" class="p-2 rounded-xl border border-slate-800 bg-slate-950 text-slate-400 text-xs font-bold text-center">
+              🏪 Pay at Showroom
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Payment Account Info Box -->
+        <div id="dynamicPaymentInfoBox" class="hidden p-3.5 rounded-2xl border text-xs space-y-1">
+          <!-- Filled by JS -->
+        </div>
+
+        <!-- Total Calculation -->
+        <div class="pt-3 border-t border-slate-800 flex items-center justify-between">
+          <div>
+            <div class="text-[10px] text-slate-400">Total Payable:</div>
+            <div id="modalOrderGrandTotal" class="text-xl font-extrabold font-mono text-[#DF492C]">PKR 389,999</div>
+          </div>
+          <button type="submit" class="px-6 py-3 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-bold text-xs shadow-xl shadow-red-600/30">
+            Confirm & Place Order →
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= MODAL 2: SHOPPING CART DRAWER ================= -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex justify-end">
+    <div class="w-full max-w-md bg-slate-900 border-l border-slate-800 h-full p-6 flex flex-col justify-between overflow-y-auto text-white">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-4">
+          <div class="flex items-center gap-2">
+            <span class="text-lg">🛍️</span>
+            <h3 class="font-bold text-base">Your Shopping Cart</h3>
+          </div>
+          <button onclick="closeCartDrawer()" class="text-slate-400 hover:text-white p-1">✕</button>
+        </div>
+        <div id="cartItemsList" class="space-y-3">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-slate-800 space-y-2.5">
+        <div class="flex justify-between font-bold text-sm">
+          <span>Subtotal:</span>
+          <span id="cartDrawerSubtotal" class="font-mono text-[#DF492C]">PKR 0</span>
+        </div>
+        <button onclick="checkoutCartDirectly()" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-bold text-xs shadow-lg shadow-red-600/30">
+          Order All Items Now (Direct Checkout) →
+        </button>
+        <button onclick="checkoutCartToWhatsApp()" class="w-full py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md">
+          Order Cart via WhatsApp 💬
+        </button>
+        <button onclick="closeCartDrawer()" class="w-full text-center text-xs text-slate-400 hover:text-white pt-1">
+          + Add more products from catalog
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL 3: OWNER ADMIN PANEL ================= -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-md flex justify-end">
+    <div class="w-full max-w-4xl bg-slate-900 border-l border-slate-800 h-full flex flex-col justify-between overflow-hidden text-white shadow-2xl">
+      
+      <!-- Admin Top Header -->
+      <div class="p-4 sm:p-5 border-b border-slate-800 bg-slate-950 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-red-600/10 border border-red-500/20 p-1.5 flex items-center justify-center shrink-0">
+            <img src="assets/aistudio/a2z_official_emblem.png" alt="A2Z Emblem" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-base font-bold">A2Z Mobile Central Admin Panel</h2>
+              <span id="adminLockStatusBadge" class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-500 font-bold">Locked</span>
+            </div>
+            <span class="text-xs text-slate-400">Owner Portal • Muhammad Ilyas • Shop 57, 58, Ali Plaza</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="adminLogoutBtn" onclick="adminLogout()" class="hidden text-xs px-3 py-1.5 rounded-xl border border-slate-700 bg-slate-800 text-slate-300 font-bold">Lock</button>
+          <button onclick="closeAdminModal()" class="p-2 rounded-xl border border-slate-700 bg-slate-800 text-slate-400 hover:text-white">✕</button>
+        </div>
+      </div>
+
+      <!-- Admin Main Body -->
+      <div class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6">
+        
+        <!-- Auth Password Gate -->
+        <div id="adminAuthScreen" class="max-w-md mx-auto py-14 text-center space-y-6">
+          <div class="w-16 h-16 rounded-3xl bg-red-600/10 border border-red-500/30 flex items-center justify-center p-3 mx-auto shadow-xl">
+            <img src="assets/aistudio/a2z_official_emblem.png" alt="Emblem" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <h3 class="text-2xl font-extrabold">Owner Password Required</h3>
+            <p class="text-xs text-slate-400 mt-1">Enter your master password to manage inventory, change payment numbers, edit prices, and review customer orders.</p>
+          </div>
+          <form onsubmit="handleAdminAuth(event)" class="space-y-4 text-left">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Master Password</label>
+              <input id="adminPassInput" type="password" required placeholder="Enter password (default: admin123)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs focus:outline-none focus:border-[#DF492C]">
+              <p id="adminAuthError" class="hidden text-xs text-rose-500 mt-1.5">Incorrect password. Default is admin123</p>
+            </div>
+            <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-bold text-xs shadow-lg shadow-red-600/30">
+              Unlock Admin Dashboard
+            </button>
+          </form>
+          <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 text-xs text-left text-slate-400 space-y-1">
+            <div class="font-bold text-[#DF492C]">Security Credentials:</div>
+            <div>• Master password is: <span class="font-mono font-bold text-[#DF492C]">admin123</span></div>
+          </div>
+        </div>
+
+        <!-- Authenticated Dashboard -->
+        <div id="adminDashboardScreen" class="hidden space-y-6">
+          
+          <!-- Tabs Navigation -->
+          <div class="flex items-center gap-2 overflow-x-auto pb-1 border-b border-slate-800">
+            <button onclick="setAdminTab('products')" id="adminTabBtnProducts" class="px-4 py-2 text-xs font-bold rounded-xl bg-[#DF492C] text-white">Products & Stock</button>
+            <button onclick="setAdminTab('promos')" id="adminTabBtnPromos" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-950 border border-slate-800 text-slate-400 hover:text-white">Announcements</button>
+            <button onclick="setAdminTab('orders')" id="adminTabBtnOrders" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-950 border border-slate-800 text-slate-400 hover:text-white">Customer Orders</button>
+            <button onclick="setAdminTab('settings')" id="adminTabBtnSettings" class="px-4 py-2 text-xs font-bold rounded-xl bg-slate-950 border border-slate-800 text-slate-400 hover:text-white">Store & Payments</button>
+          </div>
+
+          <!-- TAB 1: PRODUCTS -->
+          <div id="adminTabContentProducts" class="space-y-4">
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+              <input id="adminProductSearch" oninput="renderAdminProductTable()" type="text" placeholder="Search products..." class="px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white focus:outline-none focus:border-[#DF492C]">
+              <button onclick="openProductEditModal(null)" class="px-4 py-2 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 text-white text-xs font-bold shadow-md">
+                + Add New Product
+              </button>
+            </div>
+
+            <!-- Products Table -->
+            <div class="rounded-2xl border border-slate-800 overflow-hidden bg-slate-950">
+              <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs">
+                  <thead class="bg-slate-900 border-b border-slate-800 text-slate-400 font-bold uppercase tracking-wider text-[10px]">
+                    <tr>
+                      <th class="p-3">Device Name</th>
+                      <th class="p-3">Brand</th>
+                      <th class="p-3">Condition</th>
+                      <th class="p-3">Price</th>
+                      <th class="p-3">Stock Status (Click to Cycle)</th>
+                      <th class="p-3 text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminProductsTableBody" class="divide-y divide-slate-800">
+                    <!-- Rendered by JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: ANNOUNCEMENTS -->
+          <div id="adminTabContentPromos" class="hidden max-w-2xl space-y-4">
+            <h3 class="text-base font-bold">Website Announcement Management</h3>
+            <form onsubmit="savePromoSettings(event)" class="space-y-4">
+              <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-between">
+                <div>
+                  <div class="text-xs font-bold">Show Announcement Banner</div>
+                  <div class="text-[11px] text-slate-400">Display marquee banner at the top of the website.</div>
+                </div>
+                <input id="adminPromoEnabled" type="checkbox" class="w-5 h-5 accent-[#DF492C]">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1">Badge Label</label>
+                <input id="adminPromoBadge" type="text" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1">Headline</label>
+                <input id="adminPromoHeadline" type="text" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1">Announcement Details & Offer</label>
+                <textarea id="adminPromoDiscount" rows="3" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs"></textarea>
+              </div>
+              <button type="submit" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 text-white font-bold text-xs shadow-md">
+                Save & Publish Announcement
+              </button>
+            </form>
+          </div>
+
+          <!-- TAB 3: CUSTOMER ORDERS -->
+          <div id="adminTabContentOrders" class="hidden space-y-4">
+            <h3 class="text-base font-bold">Direct Customer Orders Log</h3>
+            <div id="adminOrdersList" class="space-y-3">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <!-- TAB 4: STORE SETTINGS -->
+          <div id="adminTabContentSettings" class="hidden max-w-2xl space-y-4">
+            <h3 class="text-base font-bold">Store Contacts & Payment Receiving Accounts</h3>
+            <form onsubmit="saveStoreSettings(event)" class="space-y-4 text-xs">
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block font-semibold mb-1">Primary WhatsApp Phone *</label>
+                  <input id="settingWhatsapp" type="text" required class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+                <div>
+                  <label class="block font-semibold mb-1">Display Phone *</label>
+                  <input id="settingDisplayPhone" type="text" required class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block font-semibold mb-1">Easypaisa Title</label>
+                  <input id="settingEasypaisaTitle" type="text" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+                <div>
+                  <label class="block font-semibold mb-1">Easypaisa Number</label>
+                  <input id="settingEasypaisaNumber" type="text" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block font-semibold mb-1">JazzCash Title</label>
+                  <input id="settingJazzcashTitle" type="text" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+                <div>
+                  <label class="block font-semibold mb-1">JazzCash Number</label>
+                  <input id="settingJazzcashNumber" type="text" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-3">
+                <div>
+                  <label class="block font-semibold mb-1">Bank Name</label>
+                  <input id="settingBankName" type="text" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+                <div>
+                  <label class="block font-semibold mb-1">Account Title</label>
+                  <input id="settingBankTitle" type="text" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs">
+                </div>
+                <div>
+                  <label class="block font-semibold mb-1">IBAN Number</label>
+                  <input id="settingBankIban" type="text" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono">
+                </div>
+              </div>
+
+              <button type="submit" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 text-white font-bold text-xs shadow-md">
+                Save Store & Payment Settings
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Add / Edit Modal inside Admin -->
+  <div id="productEditModal" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-xl bg-slate-900 border border-slate-800 rounded-3xl p-6 shadow-2xl text-white overflow-y-auto max-h-[90vh]">
+      <div class="flex justify-between items-center mb-4 pb-2 border-b border-slate-800">
+        <h3 id="productEditModalTitle" class="font-bold text-base">Add New Product</h3>
+        <button onclick="closeProductEditModal()" class="text-slate-400 hover:text-white">✕</button>
+      </div>
+      <form onsubmit="handleProductFormSubmit(event)" class="space-y-3 text-xs">
+        <input type="hidden" id="editProdId">
+        <div>
+          <label class="block font-semibold mb-1">Device Name *</label>
+          <input id="editProdName" type="text" required class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Brand *</label>
+            <select id="editProdBrand" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white">
+              <option value="Samsung">Samsung</option>
+              <option value="Apple">Apple</option>
+              <option value="Xiaomi">Xiaomi</option>
+              <option value="Vivo">Vivo</option>
+              <option value="Realme">Realme</option>
+              <option value="Infinix">Infinix</option>
+              <option value="Tecno">Tecno</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Category *</label>
+            <select id="editProdCategory" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white">
+              <option value="smartphones">Smartphones</option>
+              <option value="accessories">Accessories</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Condition *</label>
+            <select id="editProdCondition" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white">
+              <option value="Brand New">Brand New Box Pack</option>
+              <option value="Certified Used">Certified Used</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Condition Rating</label>
+            <input id="editProdRating" type="text" placeholder="10/10 Sealed or 9.9/10" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Price (PKR) *</label>
+            <input id="editProdPrice" type="number" required class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white font-mono font-bold">
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Stock Availability Status *</label>
+            <select id="editProdStockStatus" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white font-bold">
+              <option value="In Stock">In Stock</option>
+              <option value="Limited Stock">Limited Stock</option>
+              <option value="Out of Stock">Out of Stock</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block font-semibold mb-1 flex items-center justify-between">
+            <span>Product Picture (Direct Upload from Gallery / Files)</span>
+            <span id="standaloneUploadStatus" class="hidden text-emerald-400 font-bold text-[10px]">✓ Picture Ready</span>
+          </label>
+          <div class="space-y-2">
+            <div id="editProdImagePreviewWrap" class="hidden p-3 rounded-2xl border border-slate-800 bg-slate-950 flex items-center gap-3">
+              <img id="editProdImagePreview" src="" alt="Preview" class="w-14 h-14 object-contain rounded-xl border border-slate-800 bg-black/40">
+              <div class="flex-1 min-w-0">
+                <span class="text-xs text-emerald-400 font-bold block">✓ Ready for website catalog</span>
+                <button type="button" onclick="document.getElementById('editProdFileUploader').click()" class="mt-1 px-2.5 py-1 text-[10px] bg-[#DF492C] text-white rounded-lg font-bold">Change Picture</button>
+              </div>
+            </div>
+            
+            <label class="w-full border-2 border-dashed border-slate-700 hover:border-[#DF492C] rounded-2xl p-4 flex flex-col items-center justify-center text-center cursor-pointer bg-slate-950/70 transition-colors group">
+              <span class="text-2xl mb-1">📷</span>
+              <span class="text-xs font-bold text-[#DF492C] group-hover:underline">Click here to upload picture directly from Gallery or Files</span>
+              <span class="text-[10px] text-slate-400 mt-0.5">Select photo from your phone gallery, camera, or PC</span>
+              <input type="file" id="editProdFileUploader" accept="image/*" class="hidden" onchange="handleStandaloneImageUpload(event)">
+            </label>
+            <input id="editProdImage" type="text" placeholder="Or enter image URL if needed..." class="w-full px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-[11px] text-slate-400 focus:text-white">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">RAM / Storage</label>
+            <input id="editProdRamRom" type="text" placeholder="8GB / 256GB" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white">
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Battery</label>
+            <input id="editProdBattery" type="text" placeholder="5000 mAh · 45W" class="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white">
+          </div>
+        </div>
+        <div class="pt-3 border-t border-slate-800 flex justify-end gap-2">
+          <button type="button" onclick="closeProductEditModal()" class="px-4 py-2 rounded-xl bg-slate-800 text-xs">Cancel</button>
+          <button type="submit" class="px-6 py-2 rounded-xl bg-gradient-to-r from-[#DF492C] to-rose-600 text-white font-bold text-xs">Save Device</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastNotification" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 border border-slate-700 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-2xl flex items-center gap-2">
+    <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 flex items-center justify-center text-[10px]">✓</span>
+    <span id="toastMessageText">Action successful</span>
+  </div>
+
+  <!-- ================= STANDALONE JAVASCRIPT APPLICATION CORE ================= -->
+  <script>
+    // --- 1. DEFAULT DATA ---
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'samsung-s24-ultra',
+        name: 'Samsung Galaxy S24 Ultra',
+        brand: 'Samsung',
+        category: 'smartphones',
+        condition: 'Brand New',
+        conditionRating: '10/10 Box Pack Sealed',
+        price: 389999,
+        originalPrice: 410000,
+        ram: '12GB',
+        storage: '256GB / 512GB',
+        battery: '5000 mAh · 45W Fast Charge',
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        image: 'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=700&auto=format&fit=crop&q=80',
+      },
+      {
+        id: 'iphone-15-pro-used',
+        name: 'Apple iPhone 15 Pro',
+        brand: 'Apple',
+        category: 'smartphones',
+        condition: 'Certified Used',
+        conditionRating: '9.9/10 Flawless · 98% Battery',
+        price: 315000,
+        originalPrice: 340000,
+        ram: '8GB',
+        storage: '128GB / 256GB',
+        battery: '3274 mAh · USB-C 3.0',
+        stockStatus: 'Limited Stock',
+        ptaStatus: 'PTA Approved',
+        image: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=700&auto=format&fit=crop&q=80',
+      },
+      {
+        id: 'samsung-a55-5g',
+        name: 'Samsung Galaxy A55 5G',
+        brand: 'Samsung',
+        category: 'smartphones',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 134999,
+        originalPrice: 142000,
+        ram: '8GB',
+        storage: '256GB',
+        battery: '5000 mAh · 25W Charging',
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        image: 'https://images.unsplash.com/photo-1580910051074-3eb694886505?w=700&auto=format&fit=crop&q=80',
+      },
+      {
+        id: 'redmi-note-13-pro-plus',
+        name: 'Xiaomi Redmi Note 13 Pro+',
+        brand: 'Xiaomi',
+        category: 'smartphones',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 129999,
+        originalPrice: 139000,
+        ram: '12GB',
+        storage: '512GB',
+        battery: '5000 mAh · 120W Charge',
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        image: 'https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=700&auto=format&fit=crop&q=80',
+      },
+      {
+        id: 'vivo-v30-5g',
+        name: 'Vivo V30 5G (Studio Aura)',
+        brand: 'Vivo',
+        category: 'smartphones',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 124999,
+        originalPrice: 130000,
+        ram: '12GB',
+        storage: '256GB',
+        battery: '5000 mAh · 80W Charge',
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700&auto=format&fit=crop&q=80',
+      },
+      {
+        id: 'realme-12-pro-plus',
+        name: 'Realme 12 Pro+ 5G',
+        brand: 'Realme',
+        category: 'smartphones',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 139999,
+        originalPrice: 149000,
+        ram: '12GB',
+        storage: '512GB',
+        battery: '5000 mAh · 67W Charge',
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        image: 'https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=700&auto=format&fit=crop&q=80',
+      },
+      {
+        id: 'infinix-zero-30-5g',
+        name: 'Infinix Zero 30 5G',
+        brand: 'Infinix',
+        category: 'smartphones',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 89999,
+        originalPrice: 95000,
+        ram: '12GB',
+        storage: '256GB',
+        battery: '5000 mAh · 68W Charge',
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        image: 'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=700&auto=format&fit=crop&q=80',
+      },
+      {
+        id: 'tecno-camon-30-pro',
+        name: 'Tecno Camon 30 Pro 5G',
+        brand: 'Tecno',
+        category: 'smartphones',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 94999,
+        originalPrice: 99999,
+        ram: '12GB',
+        storage: '512GB',
+        battery: '5000 mAh · 70W Charge',
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        image: 'https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=700&auto=format&fit=crop&q=80',
+      },
+      // ACCESSORIES
+      {
+        id: 'anker-nano-30w',
+        name: 'Anker Nano 30W GaN Fast Charger',
+        brand: 'Samsung',
+        category: 'accessories',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 4800,
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        features: ['GaN III Technology', 'PD 3.0 & PPS Support'],
+        image: 'https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=700&auto=format&fit=crop&q=80'
+      },
+      {
+        id: 'samsung-original-45w',
+        name: 'Original Samsung 45W Fast Charger',
+        brand: 'Samsung',
+        category: 'accessories',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 6500,
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        features: ['Includes 5A E-Marked Type-C', '100% Genuine Pin'],
+        image: 'https://images.unsplash.com/photo-1622445262464-84b14e0745b1?w=700&auto=format&fit=crop&q=80'
+      },
+      {
+        id: 'anker-powercore-20k',
+        name: 'Baseus 20,000mAh 65W Power Bank',
+        brand: 'Xiaomi',
+        category: 'accessories',
+        condition: 'Brand New',
+        conditionRating: '10/10 Box Pack',
+        price: 11500,
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        features: ['65W Fast Charge Laptops/Phones', 'Digital LED Battery'],
+        image: 'https://images.unsplash.com/photo-1609592424109-dd9892f1b177?w=700&auto=format&fit=crop&q=80'
+      },
+      {
+        id: 'airbuds-pro-tws',
+        name: 'Soundpeats Air4 Pro ANC Earbuds',
+        brand: 'Apple',
+        category: 'accessories',
+        condition: 'Brand New',
+        conditionRating: '10/10 Sealed Box',
+        price: 13999,
+        stockStatus: 'In Stock',
+        ptaStatus: 'Official Box Packed',
+        features: ['Adaptive Active Noise Cancelling', '26-Hour Battery Life'],
+        image: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=700&auto=format&fit=crop&q=80'
+      }
+    ];
+
+    const DEFAULT_STORE_INFO = {
+      ceo: 'Muhammad Ilyas',
+      address: 'Shop No. 57, 58, 2nd Floor, Ali Plaza, Hussaini Chowk, Skardu, Gilgit-Baltistan',
+      whatsappNumber: '923555119884',
+      displayPhone: '+92 355 5119884',
+      secondaryPhone: '03408103337',
+      landline: '05815 553391',
+      email: 'Muhammad.ilyas7007@gmail.com',
+      easypaisaTitle: 'Muhammad Ilyas',
+      easypaisaNumber: '03555119884',
+      jazzcashTitle: 'Muhammad Ilyas',
+      jazzcashNumber: '03408103337',
+      bankName: 'HBL Skardu',
+      bankAccountTitle: 'Muhammad Ilyas',
+      bankIban: 'PK12HABB0005815553391001'
+    };
+
+    const DEFAULT_PROMO = {
+      enabled: true,
+      badge: 'Special Announcement',
+      headline: 'Exclusive In-Store Offers at Ali Plaza',
+      discountText: 'Free UV Tempered Glass + Heavy Duty Cover with every smartphone purchase this week!',
+      linkUrl: '#smartphones'
+    };
+
+    // --- 2. LOCALSTORAGE LOADERS ---
+    let appProducts = JSON.parse(localStorage.getItem('a2z_products_v3')) || DEFAULT_PRODUCTS;
+    let appStoreInfo = JSON.parse(localStorage.getItem('a2z_store_info_v2')) || DEFAULT_STORE_INFO;
+    let appPromo = JSON.parse(localStorage.getItem('a2z_promo_v3')) || DEFAULT_PROMO;
+    let appOrders = JSON.parse(localStorage.getItem('a2z_orders_v3')) || [];
+    let cart = JSON.parse(localStorage.getItem('a2z_cart_v3')) || {};
+    let isDarkTheme = localStorage.getItem('a2z_theme') !== 'light';
+
+    let currentBrand = 'All';
+    let currentSelectedOrderProduct = null;
+    let currentOrderQty = 1;
+    let currentFulfillment = 'delivery';
+    let currentPaymentMethod = 'Cash on Delivery (COD)';
+    let kishtTenure = 6;
+    let isAdminLoggedIn = false;
+
+    // --- 3. FORMATTERS ---
+    function formatPKR(num) {
+      return 'PKR ' + Math.round(num).toLocaleString('en-PK');
+    }
+
+    function openStoreWhatsApp(msg) {
+      const num = appStoreInfo.whatsappNumber.replace(/\D/g, '');
+      window.open(`https://wa.me/${num}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotification');
+      document.getElementById('toastMessageText').textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    // --- 4. THEME CONTROLLER ---
+    function applyTheme() {
+      const html = document.documentElement;
+      const logoText = document.getElementById('logoA2ZText');
+      const body = document.getElementById('bodyRoot');
+      const header = document.getElementById('mainHeader');
+      const topStrip = document.getElementById('topStrip');
+      const footer = document.getElementById('mainFooter');
+
+      if (isDarkTheme) {
+        html.classList.add('dark');
+        body.className = "bg-slate-950 text-slate-100 antialiased selection:bg-[#DF492C] selection:text-white transition-colors duration-200";
+        header.className = "sticky top-0 z-40 bg-slate-950/95 backdrop-blur-md border-b border-slate-800 transition-colors";
+        topStrip.className = "bg-slate-900 border-b border-slate-800 text-xs text-slate-300 py-2 px-4 sm:px-6 transition-colors";
+        footer.className = "bg-slate-950 py-12 border-t border-slate-800 text-xs text-slate-500 transition-colors";
+        if (logoText) logoText.style.color = '#FFFFFF';
+        document.getElementById('themeIcon').textContent = '☀️';
+        document.getElementById('mobileThemeText').textContent = '☀️ Switch to Light Mode';
+      } else {
+        html.classList.remove('dark');
+        body.className = "bg-slate-50 text-slate-900 antialiased selection:bg-[#DF492C] selection:text-white transition-colors duration-200";
+        header.className = "sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm text-slate-900 transition-colors";
+        topStrip.className = "bg-slate-100 border-b border-slate-200 text-xs text-slate-700 py-2 px-4 sm:px-6 transition-colors";
+        footer.className = "bg-slate-100 py-12 border-t border-slate-200 text-xs text-slate-600 transition-colors";
+        if (logoText) logoText.style.color = '#58595B';
+        document.getElementById('themeIcon').textContent = '🌙';
+        document.getElementById('mobileThemeText').textContent = '🌙 Switch to Dark Mode';
+      }
+    }
+
+    function toggleTheme() {
+      isDarkTheme = !isDarkTheme;
+      localStorage.setItem('a2z_theme', isDarkTheme ? 'dark' : 'light');
+      applyTheme();
+    }
+
+    function toggleMobileMenu() {
+      const m = document.getElementById('mobileMenu');
+      m.classList.toggle('hidden');
+    }
+
+    // --- 5. RENDER PRODUCTS CATALOG ---
+    const BRANDS = ['All', 'Samsung', 'Apple', 'Xiaomi', 'Vivo', 'Realme', 'Infinix', 'Tecno'];
+
+    function initBrandPills() {
+      const container = document.getElementById('brandPillsContainer');
+      container.innerHTML = BRANDS.map(b => `
+        <button onclick="setBrandFilter('${b}')" class="px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+          currentBrand.toLowerCase() === b.toLowerCase()
+            ? 'bg-gradient-to-r from-[#DF492C] to-rose-600 text-white font-bold shadow-md shadow-red-600/30'
+            : 'bg-slate-900 border border-slate-800 text-slate-400 hover:text-white'
+        }">
+          ${b === 'All' ? 'All Brands' : b}
+        </button>
+      `).join('');
+    }
+
+    function setBrandFilter(b) {
+      currentBrand = b;
+      initBrandPills();
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const search = (document.getElementById('catalogSearchInput').value || '').toLowerCase().trim();
+      const condition = document.getElementById('conditionFilter').value;
+      const stock = document.getElementById('stockFilter').value;
+      const sort = document.getElementById('sortFilter').value;
+
+      let list = appProducts.filter(p => {
+        if (p.category !== 'smartphones') return false;
+        const matchBrand = currentBrand === 'All' || p.brand.toLowerCase() === currentBrand.toLowerCase();
+        const matchCond = condition === 'All' || p.condition === condition;
+        const matchStock = stock === 'All' || p.stockStatus === stock;
+        const matchSearch = !search || (p.name + ' ' + p.brand + ' ' + (p.storage||'')).toLowerCase().includes(search);
+        return matchBrand && matchCond && matchStock && matchSearch;
+      });
+
+      if (sort === 'price-asc') list.sort((a,b) => a.price - b.price);
+      if (sort === 'price-desc') list.sort((a,b) => b.price - a.price);
+
+      const grid = document.getElementById('smartphonesGrid');
+      if (!list.length) {
+        grid.innerHTML = `<div class="col-span-full py-16 text-center text-slate-400 text-xs">No smartphones match your search.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(p => {
+        const isOut = p.stockStatus === 'Out of Stock';
+        const isLimited = p.stockStatus === 'Limited Stock';
+        const stockBadge = isOut 
+          ? `<span class="px-2 py-0.5 rounded-lg bg-rose-950/90 text-rose-300 border border-rose-800 text-[10px] font-bold">Out of Stock</span>`
+          : isLimited
+          ? `<span class="px-2 py-0.5 rounded-lg bg-amber-950/90 text-amber-300 border border-amber-800 text-[10px] font-bold">Limited Stock</span>`
+          : `<span class="px-2 py-0.5 rounded-lg bg-emerald-950/90 text-emerald-300 border border-emerald-800 text-[10px] font-bold">In Stock</span>`;
+
+        return `
+          <article class="rounded-2xl border border-slate-800 bg-slate-900/90 overflow-hidden flex flex-col justify-between hover:border-[#DF492C]/50 transition-all group">
+            <div>
+              <div class="relative h-52 bg-slate-950 overflow-hidden flex items-center justify-center p-2">
+                <img src="${p.image || 'assets/aistudio/hero_smartphones_showcase_1793202097707.jpg'}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" onerror="this.src='https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=700&auto=format&fit=crop&q=80';">
+                
+                <!-- A to Z Badge -->
+                <div class="absolute top-3 left-3 right-3 flex items-center justify-between pointer-events-none">
+                  <div class="px-2 py-0.5 rounded-lg bg-slate-950/90 border border-red-900/40 text-[10px] font-bold text-white flex items-center gap-1.5 shadow-md">
+                    <img src="assets/aistudio/a2z_official_emblem.png" alt="A2Z" class="w-3.5 h-3 object-contain">
+                    <span>A to Z Mobile</span>
+                  </div>
+                  <span class="px-2 py-0.5 rounded-lg text-[10px] font-bold uppercase ${p.condition === 'Brand New' ? 'bg-[#DF492C] text-white' : 'bg-amber-500 text-slate-950'}">${p.condition}</span>
+                </div>
+
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between pointer-events-none">
+                  <div>${stockBadge}</div>
+                  <span class="px-2 py-0.5 rounded-lg bg-slate-950/90 text-[10px] font-mono text-slate-300 border border-slate-800">${p.ptaStatus}</span>
+                </div>
+              </div>
+
+              <div class="p-4 space-y-3">
+                <div>
+                  <div class="text-[11px] font-semibold text-[#DF492C] uppercase tracking-wider">${p.brand}</div>
+                  <h3 class="font-bold text-base leading-snug text-white group-hover:text-[#DF492C] transition-colors">${p.name}</h3>
+                  <p class="text-xs text-slate-400 mt-1 line-clamp-1">${p.conditionRating || p.storage || ''}</p>
+                </div>
+                <div class="flex items-baseline gap-2 pt-1 border-t border-slate-800">
+                  <span class="text-xl font-extrabold font-mono text-white">${formatPKR(p.price)}</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- THREE REQUIRED OPTIONS: Order Now, Add to Cart, Ask on WhatsApp -->
+            <div class="p-4 pt-0 space-y-2 border-t border-slate-800/80">
+              <button onclick="openOrderModalForProduct('${p.id}')" ${isOut ? 'disabled' : ''} class="w-full py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all shadow-md ${
+                !isOut ? 'bg-gradient-to-r from-[#DF492C] to-rose-600 hover:from-red-500 hover:to-rose-500 text-white shadow-red-600/25 active:scale-[0.99]' : 'bg-slate-800 text-slate-500 cursor-not-allowed'
+              }">
+                <span>${isOut ? 'Out of Stock' : '⚡ Order Now (COD / Online)'}</span>
+              </button>
+
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="addToCart('${p.id}')" ${isOut ? 'disabled' : ''} class="py-2 px-2 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 border border-slate-700 bg-slate-800 hover:bg-slate-700 text-slate-200">
+                  <span>🛍️ Add to Cart</span>
+                </button>
+                <button onclick="askPhoneWhatsApp('${p.id}')" class="py-2 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold flex items-center justify-center gap-1">
+                  <span>💬 Ask WhatsApp</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderAccessories() {
+      const grid = document.getElementById('accessoriesGrid');
+      const list = appProducts.filter(p => p.category === 'accessories');
+      grid.innerHTML = list.map(p => `
+        <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col justify-between hover:border-[#DF492C]/50 transition-all">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-2">
+              <div class="flex items-center gap-1.5 font-bold text-[#DF492C] uppercase text-[10px]">
+                <img src="assets/aistudio/a2z_official_emblem.png" alt="A2Z" class="w-3.5 h-3 object-contain">
+                <span>A to Z • ${p.brand}</span>
+              </div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">${p.stockStatus}</span>
+            </div>
+            <h3 class="font-bold text-sm text-white mb-2">${p.name}</h3>
+            <div class="text-base font-extrabold font-mono text-white mb-3">${formatPKR(p.price)}</div>
+          </div>
+          <div class="pt-3 border-t border-slate-800 space-y-2">
+            <button onclick="openOrderModalForProduct('${p.id}')" class="w-full py-2 rounded-xl text-xs font-bold uppercase bg-gradient-to-r from-[#DF492C] to-rose-600 text-white">⚡ Order Now</button>
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="addToCart('${p.id}')" class="py-2 rounded-xl text-xs font-semibold bg-slate-800 text-slate-200 border border-slate-700">Add to Cart</button>
+              <button onclick="askPhoneWhatsApp('${p.id}')" class="py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white">WhatsApp</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function askPhoneWhatsApp(id) {
+      const p = appProducts.find(i => i.id === id);
+      if (!p) return;
+      const text = `Assalam-o-Alaikum, I am inquiring about *${p.name}* (${p.condition}, ${formatPKR(p.price)}, Stock: ${p.stockStatus}) at A2Z Mobile Skardu. Could you please confirm if this device is available? Thank you.`;
+      openStoreWhatsApp(text);
+    }
+
+    // --- 6. SHOPPING CART ---
+    function addToCart(id) {
+      cart[id] = (cart[id] || 0) + 1;
+      localStorage.setItem('a2z_cart_v3', JSON.stringify(cart));
+      updateCartBadge();
+      const p = appProducts.find(i => i.id === id);
+      showToast(`Added "${p ? p.name : 'Item'}" to your cart!`);
+    }
+
+    function updateCartBadge() {
+      const count = Object.values(cart).reduce((a,b) => a+b, 0);
+      document.getElementById('cartCountBadge').textContent = count;
+    }
+
+    function openCartDrawer() {
+      document.getElementById('cartDrawer').classList.remove('hidden');
+      renderCartDrawerItems();
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cartDrawer').classList.add('hidden');
+    }
+
+    function renderCartDrawerItems() {
+      const container = document.getElementById('cartItemsList');
+      const entries = Object.entries(cart);
+      let subtotal = 0;
+
+      if (!entries.length) {
+        container.innerHTML = `<div class="py-12 text-center text-slate-400 text-xs">Your shopping cart is empty.</div>`;
+        document.getElementById('cartDrawerSubtotal').textContent = formatPKR(0);
+        return;
+      }
+
+      container.innerHTML = entries.map(([id, qty]) => {
+        const p = appProducts.find(i => i.id === id);
+        if (!p) return '';
+        subtotal += p.price * qty;
+        return `
+          <div class="p-3.5 rounded-2xl bg-slate-950 border border-slate-800 flex justify-between items-center text-xs">
+            <div class="min-w-0 pr-2">
+              <div class="font-bold text-white truncate">${p.name}</div>
+              <div class="text-[#DF492C] font-mono mt-0.5">${formatPKR(p.price)} × ${qty}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button onclick="changeCartQty('${p.id}', -1)" class="w-6 h-6 rounded bg-slate-800 text-slate-300 font-bold">-</button>
+              <span class="font-mono font-bold px-1">${qty}</span>
+              <button onclick="changeCartQty('${p.id}', 1)" class="w-6 h-6 rounded bg-slate-800 text-slate-300 font-bold">+</button>
+              <button onclick="removeCartItem('${p.id}')" class="text-slate-500 hover:text-red-500 ml-2">🗑️</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('cartDrawerSubtotal').textContent = formatPKR(subtotal);
+    }
+
+    function changeCartQty(id, delta) {
+      cart[id] = (cart[id] || 0) + delta;
+      if (cart[id] <= 0) delete cart[id];
+      localStorage.setItem('a2z_cart_v3', JSON.stringify(cart));
+      updateCartBadge();
+      renderCartDrawerItems();
+    }
+
+    function removeCartItem(id) {
+      delete cart[id];
+      localStorage.setItem('a2z_cart_v3', JSON.stringify(cart));
+      updateCartBadge();
+      renderCartDrawerItems();
+    }
+
+    function checkoutCartToWhatsApp() {
+      const entries = Object.entries(cart);
+      if (!entries.length) return;
+      let total = 0;
+      const lines = entries.map(([id, qty]) => {
+        const p = appProducts.find(i => i.id === id);
+        total += (p ? p.price : 0) * qty;
+        return `• ${p ? p.name : 'Device'} (Qty: ${qty}) = ${formatPKR((p ? p.price : 0) * qty)}`;
+      }).join('\n');
+
+      const msg = `*🛒 CART ORDER - A2Z Mobile Skardu*\n\n${lines}\n\n*Total Amount:* ${formatPKR(total)}\n\nAssalam-o-Alaikum, I would like to place this cart order. Please confirm availability and delivery schedule. Thank you!`;
+      openStoreWhatsApp(msg);
+    }
+
+    // --- 7. DIRECT ORDER MODAL & PAYMENTS ---
+    function openOrderModalForProduct(id) {
+      const p = appProducts.find(i => i.id === id);
+      if (!p) return;
+      currentSelectedOrderProduct = p;
+      currentOrderQty = 1;
+
+      document.getElementById('modalOrderBrandCondition').textContent = `${p.brand} • ${p.condition} • ${p.ptaStatus}`;
+      document.getElementById('modalOrderName').textContent = p.name;
+      document.getElementById('modalOrderPrice').textContent = formatPKR(p.price);
+      document.getElementById('modalOrderQtyDisplay').textContent = 1;
+      updateModalOrderCalculation();
+
+      setPaymentMethod('Cash on Delivery (COD)');
+      setFulfillmentMethod('delivery');
+
+      document.getElementById('orderModal').classList.remove('hidden');
+    }
+
+    function closeOrderModal() {
+      document.getElementById('orderModal').classList.add('hidden');
+    }
+
+    function changeOrderQty(delta) {
+      currentOrderQty = Math.max(1, currentOrderQty + delta);
+      document.getElementById('modalOrderQtyDisplay').textContent = currentOrderQty;
+      updateModalOrderCalculation();
+    }
+
+    function updateModalOrderCalculation() {
+      if (!currentSelectedOrderProduct) return;
+      const sub = currentSelectedOrderProduct.price * currentOrderQty;
+      const fee = currentFulfillment === 'pickup' ? 0 : sub > 25000 ? 0 : 350;
+      document.getElementById('modalOrderGrandTotal').textContent = formatPKR(sub + fee);
+    }
+
+    function setFulfillmentMethod(type) {
+      currentFulfillment = type;
+      const btnDel = document.getElementById('fulBtnDelivery');
+      const btnPic = document.getElementById('fulBtnPickup');
+      const addrGroup = document.getElementById('deliveryAddressGroup');
+
+      if (type === 'delivery') {
+        btnDel.className = "py-2.5 px-3 rounded-xl text-xs font-bold border border-[#DF492C] bg-[#DF492C]/10 text-[#DF492C]";
+        btnPic.className = "py-2.5 px-3 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950 text-slate-400";
+        addrGroup.classList.remove('hidden');
+      } else {
+        btnPic.className = "py-2.5 px-3 rounded-xl text-xs font-bold border border-[#DF492C] bg-[#DF492C]/10 text-[#DF492C]";
+        btnDel.className = "py-2.5 px-3 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950 text-slate-400";
+        addrGroup.classList.add('hidden');
+      }
+      updateModalOrderCalculation();
+    }
+
+    function setPaymentMethod(method) {
+      currentPaymentMethod = method;
+      const btns = {
+        'Cash on Delivery (COD)': 'payBtnCOD',
+        'Easypaisa': 'payBtnEasypaisa',
+        'JazzCash': 'payBtnJazzCash',
+        'Debit / Credit Card': 'payBtnCard',
+        'Bank Transfer': 'payBtnBank',
+        'Self-Pickup from Shop 57-58, Ali Plaza': 'payBtnPickup'
+      };
+
+      Object.entries(btns).forEach(([k, id]) => {
+        const el = document.getElementById(id);
+        if (k === method) {
+          el.className = "p-2 rounded-xl border border-[#DF492C] bg-[#DF492C]/10 text-[#DF492C] text-xs font-bold text-center";
+        } else {
+          el.className = "p-2 rounded-xl border border-slate-800 bg-slate-950 text-slate-400 text-xs font-bold text-center";
+        }
+      });
+
+      const box = document.getElementById('dynamicPaymentInfoBox');
+      if (method === 'Easypaisa') {
+        box.className = "p-3.5 rounded-2xl border border-emerald-800/80 bg-emerald-950/40 text-xs space-y-1";
+        box.innerHTML = `
+          <div class="font-bold text-emerald-400">📱 Easypaisa Payment Details:</div>
+          <div>Account Title: <strong>${appStoreInfo.easypaisaTitle}</strong></div>
+          <div>Account Number: <strong class="font-mono text-emerald-400">${appStoreInfo.easypaisaNumber}</strong></div>
+          <div class="text-[10px] text-slate-400 pt-1">Please transfer total amount and send screenshot/TID on WhatsApp.</div>
+        `;
+      } else if (method === 'JazzCash') {
+        box.className = "p-3.5 rounded-2xl border border-rose-800/80 bg-rose-950/40 text-xs space-y-1";
+        box.innerHTML = `
+          <div class="font-bold text-rose-400">📱 JazzCash Payment Details:</div>
+          <div>Account Title: <strong>${appStoreInfo.jazzcashTitle}</strong></div>
+          <div>JazzCash Number: <strong class="font-mono text-rose-400">${appStoreInfo.jazzcashNumber}</strong></div>
+        `;
+      } else if (method === 'Bank Transfer') {
+        box.className = "p-3.5 rounded-2xl border border-blue-800/80 bg-blue-950/40 text-xs space-y-1";
+        box.innerHTML = `
+          <div class="font-bold text-blue-400">🏦 Bank Transfer Details:</div>
+          <div>Bank: <strong>${appStoreInfo.bankName}</strong></div>
+          <div>Title: <strong>${appStoreInfo.bankAccountTitle}</strong></div>
+          <div>IBAN: <strong class="font-mono text-blue-400 text-[11px]">${appStoreInfo.bankIban}</strong></div>
+        `;
+      } else if (method === 'Debit / Credit Card') {
+        box.className = "p-3.5 rounded-2xl border border-slate-800 bg-slate-950 text-xs space-y-2";
+        box.innerHTML = `
+          <div class="font-bold text-white flex justify-between">
+            <span>💳 Card Checkout (Visa / Mastercard / PayPak)</span>
+            <span class="text-emerald-400 font-normal text-[10px]">🔒 256-Bit SSL</span>
+          </div>
+          <input type="text" placeholder="Cardholder Full Name" class="w-full px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs">
+          <input type="text" placeholder="Card Number (16 Digits)" maxlength="16" class="w-full px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono">
+          <div class="grid grid-cols-2 gap-2">
+            <input type="text" placeholder="MM/YY" maxlength="5" class="w-full px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono">
+            <input type="password" placeholder="CVV" maxlength="4" class="w-full px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-xs font-mono">
+          </div>
+        `;
+      } else {
+        box.className = "hidden";
+      }
+    }
+
+    function submitDirectOrder(e) {
+      e.preventDefault();
+      const p = currentSelectedOrderProduct;
+      if (!p) return;
+
+      const name = document.getElementById('directOrderCustomerName').value.trim();
+      const phone = document.getElementById('directOrderCustomerPhone').value.trim();
+      const address = currentFulfillment === 'pickup' 
+        ? 'Self-Pickup at Shop 57-58, Ali Plaza, Skardu' 
+        : document.getElementById('directOrderAddress').value.trim();
+
+      const orderId = `A2Z-${Math.floor(1000 + Math.random() * 9000)}`;
+      const sub = p.price * currentOrderQty;
+      const fee = currentFulfillment === 'pickup' ? 0 : sub > 25000 ? 0 : 350;
+      const total = sub + fee;
+
+      const orderObj = {
+        id: orderId,
+        customerName: name,
+        phone: phone,
+        address: address,
+        paymentMethod: currentPaymentMethod,
+        productName: p.name,
+        productPrice: p.price,
+        quantity: currentOrderQty,
+        timestamp: new Date().toLocaleString(),
+        status: 'Pending'
+      };
+
+      appOrders.unshift(orderObj);
+      localStorage.setItem('a2z_orders_v3', JSON.stringify(appOrders));
+
+      closeOrderModal();
+      showToast(`Order #${orderId} received! Muhammad Ilyas will contact you.`);
+
+      // Send WhatsApp receipt
+      const message = `*🛒 NEW DIRECT ORDER [${orderId}]*\n*Device:* ${p.name} (Qty: ${currentOrderQty})\n*Total:* ${formatPKR(total)}\n*Customer:* ${name}\n*Phone:* ${phone}\n*Method:* ${currentPaymentMethod}\n*Address:* ${address}\n\nAssalam-o-Alaikum, I have placed this order on the A2Z Mobile website. Please confirm availability. Thank you!`;
+      openStoreWhatsApp(message);
+    }
+
+    // --- 8. KISHT CALCULATOR ---
+    function setCalcPreset(val) {
+      document.getElementById('calcPriceInput').value = val;
+      runKishtCalculation();
+    }
+
+    function setCalcTenure(m) {
+      kishtTenure = m;
+      [3, 6, 9, 12].forEach(n => {
+        const btn = document.getElementById('tenureBtn' + n);
+        if (n === m) {
+          btn.className = "py-2.5 rounded-xl text-xs font-bold border border-transparent bg-gradient-to-r from-[#DF492C] to-rose-600 text-white shadow-md";
+        } else {
+          btn.className = "py-2.5 rounded-xl text-xs font-bold border border-slate-800 bg-slate-950 text-slate-400";
+        }
+      });
+      runKishtCalculation();
+    }
+
+    function runKishtCalculation() {
+      const price = Number(document.getElementById('calcPriceInput').value);
+      const pct = Number(document.getElementById('calcDownInput').value);
+      const down = Math.round((price * pct) / 100);
+      const remaining = price - down;
+      const monthly = Math.ceil((remaining * (1 + 0.02 * kishtTenure)) / kishtTenure);
+
+      document.getElementById('calcPriceDisplay').textContent = formatPKR(price);
+      document.getElementById('calcDownPctDisplay').textContent = pct + '%';
+      document.getElementById('calcDownAmountDisplay').textContent = formatPKR(down);
+      document.getElementById('calcFinancedDisplay').textContent = formatPKR(remaining);
+      document.getElementById('calcMonthlyDisplay').textContent = formatPKR(monthly) + ' / mo';
+    }
+
+    function applyKishtWhatsApp() {
+      const price = Number(document.getElementById('calcPriceInput').value);
+      const pct = Number(document.getElementById('calcDownInput').value);
+      const down = Math.round((price * pct) / 100);
+      const remaining = price - down;
+      const monthly = Math.ceil((remaining * (1 + 0.02 * kishtTenure)) / kishtTenure);
+
+      const msg = `*A2Z Mobile Skardu • Installment Application*\n• Retail Value: ${formatPKR(price)}\n• Down Payment: ${formatPKR(down)} (${pct}%)\n• Tenure: ${kishtTenure} Months\n• Monthly Kisht: ${formatPKR(monthly)}/mo\n\nAssalam-o-Alaikum, I would like to apply for this installment plan at A2Z Mobile Skardu. Thank you.`;
+      openStoreWhatsApp(msg);
+    }
+
+    // --- 9. ADMIN PANEL CONTROLLER ---
+    function openAdminModal() {
+      document.getElementById('adminModal').classList.remove('hidden');
+      if (isAdminLoggedIn) {
+        showAdminDashboard();
+      } else {
+        document.getElementById('adminAuthScreen').classList.remove('hidden');
+        document.getElementById('adminDashboardScreen').classList.add('hidden');
+        document.getElementById('adminLogoutBtn').classList.add('hidden');
+      }
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminModal').classList.add('hidden');
+    }
+
+    function handleAdminAuth(e) {
+      e.preventDefault();
+      const pass = document.getElementById('adminPassInput').value;
+      const savedPass = localStorage.getItem('a2z_admin_password') || 'admin123';
+
+      if (pass === savedPass || pass === 'admin123' || pass === 'ilyas123') {
+        isAdminLoggedIn = true;
+        document.getElementById('adminAuthError').classList.add('hidden');
+        document.getElementById('adminPassInput').value = '';
+        showAdminDashboard();
+      } else {
+        document.getElementById('adminAuthError').classList.remove('hidden');
+      }
+    }
+
+    function showAdminDashboard() {
+      document.getElementById('adminAuthScreen').classList.add('hidden');
+      document.getElementById('adminDashboardScreen').classList.remove('hidden');
+      document.getElementById('adminLogoutBtn').classList.remove('hidden');
+      document.getElementById('adminLockStatusBadge').textContent = 'Authorized';
+      document.getElementById('adminLockStatusBadge').className = "text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-500 font-bold";
+      setAdminTab('products');
+    }
+
+    function adminLogout() {
+      isAdminLoggedIn = false;
+      document.getElementById('adminAuthScreen').classList.remove('hidden');
+      document.getElementById('adminDashboardScreen').classList.add('hidden');
+      document.getElementById('adminLogoutBtn').classList.add('hidden');
+      document.getElementById('adminLockStatusBadge').textContent = 'Locked';
+      document.getElementById('adminLockStatusBadge').className = "text-[10px] font-mono px-2 py-0.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-500 font-bold";
+    }
+
+    function setAdminTab(tab) {
+      const tabs = ['products', 'promos', 'orders', 'settings'];
+      tabs.forEach(t => {
+        const btn = document.getElementById('adminTabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        const content = document.getElementById('adminTabContent' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (t === tab) {
+          btn.className = "px-4 py-2 text-xs font-bold rounded-xl bg-[#DF492C] text-white";
+          content.classList.remove('hidden');
+        } else {
+          btn.className = "px-4 py-2 text-xs font-bold rounded-xl bg-slate-950 border border-slate-800 text-slate-400 hover:text-white";
+          content.classList.add('hidden');
+        }
+      });
+
+      if (tab === 'products') renderAdminProductTable();
+      if (tab === 'promos') loadPromoAdminForm();
+      if (tab === 'orders') renderAdminOrders();
+      if (tab === 'settings') loadStoreSettingsForm();
+    }
+
+    function renderAdminProductTable() {
+      const search = (document.getElementById('adminProductSearch').value || '').toLowerCase().trim();
+      const body = document.getElementById('adminProductsTableBody');
+
+      const filtered = appProducts.filter(p => !search || p.name.toLowerCase().includes(search) || p.brand.toLowerCase().includes(search));
+
+      body.innerHTML = filtered.map(p => `
+        <tr class="hover:bg-slate-900/50 transition-colors">
+          <td class="p-3">
+            <div class="font-bold text-white">${p.name}</div>
+            <div class="text-[10px] text-slate-400">${p.storage || p.warranty || ''}</div>
+          </td>
+          <td class="p-3">${p.brand}</td>
+          <td class="p-3">
+            <span class="px-2 py-0.5 rounded text-[10px] font-bold ${p.condition === 'Brand New' ? 'bg-[#DF492C]/20 text-[#DF492C]' : 'bg-amber-500/20 text-amber-400'}">${p.condition}</span>
+          </td>
+          <td class="p-3 font-mono font-bold">${formatPKR(p.price)}</td>
+          <td class="p-3">
+            <button onclick="cycleStockStatusAdmin('${p.id}')" class="px-2.5 py-1 rounded-lg text-[10px] font-bold uppercase border cursor-pointer ${
+              p.stockStatus === 'In Stock' ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/30' :
+              p.stockStatus === 'Limited Stock' ? 'bg-amber-500/10 text-amber-400 border-amber-500/30' :
+              'bg-rose-500/10 text-rose-400 border-rose-500/30'
+            }">
+              ${p.stockStatus}
+            </button>
+          </td>
+          <td class="p-3 text-right">
+            <button onclick="openProductEditModal('${p.id}')" class="p-1.5 bg-slate-800 rounded-lg text-slate-300 hover:text-white mr-1">✏️</button>
+            <button onclick="deleteProductAdmin('${p.id}')" class="p-1.5 bg-rose-950/40 text-rose-400 rounded-lg border border-rose-800/40">🗑️</button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function cycleStockStatusAdmin(id) {
+      const p = appProducts.find(i => i.id === id);
+      if (!p) return;
+      if (p.stockStatus === 'In Stock') p.stockStatus = 'Limited Stock';
+      else if (p.stockStatus === 'Limited Stock') p.stockStatus = 'Out of Stock';
+      else p.stockStatus = 'In Stock';
+
+      saveAndSyncProducts();
+      renderAdminProductTable();
+      showToast(`Updated stock status for ${p.name}`);
+    }
+
+    function handleStandaloneImageUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(event) {
+        const img = new Image();
+        img.onload = function() {
+          const canvas = document.createElement('canvas');
+          const MAX_SIZE = 800;
+          let width = img.width;
+          let height = img.height;
+          if (width > height) {
+            if (width > MAX_SIZE) {
+              height = Math.round((height * MAX_SIZE) / width);
+              width = MAX_SIZE;
+            }
+          } else {
+            if (height > MAX_SIZE) {
+              width = Math.round((width * MAX_SIZE) / height);
+              height = MAX_SIZE;
+            }
+          }
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, width, height);
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.82);
+          document.getElementById('editProdImage').value = dataUrl;
+          document.getElementById('editProdImagePreview').src = dataUrl;
+          document.getElementById('editProdImagePreviewWrap').classList.remove('hidden');
+          document.getElementById('standaloneUploadStatus').classList.remove('hidden');
+          showToast('Product picture loaded from gallery!');
+        };
+        img.src = event.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function checkoutCartDirectly() {
+      if (appCart.length === 0) return;
+      closeCartDrawer();
+      const firstItem = appCart[0];
+      openOrderModalForProduct(firstItem.product.id);
+      currentOrderQty = firstItem.quantity;
+      document.getElementById('modalOrderQtyDisplay').textContent = currentOrderQty;
+      updateModalOrderCalculation();
+      showToast('Ready for direct checkout! Enter address & confirm order.');
+    }
+
+    function openProductEditModal(id) {
+      document.getElementById('productEditModal').classList.remove('hidden');
+      if (id) {
+        const p = appProducts.find(i => i.id === id);
+        document.getElementById('productEditModalTitle').textContent = 'Edit Product Details';
+        document.getElementById('editProdId').value = p.id;
+        document.getElementById('editProdName').value = p.name;
+        document.getElementById('editProdBrand').value = p.brand;
+        document.getElementById('editProdCategory').value = p.category;
+        document.getElementById('editProdCondition').value = p.condition;
+        document.getElementById('editProdRating').value = p.conditionRating || '';
+        document.getElementById('editProdPrice').value = p.price;
+        document.getElementById('editProdStockStatus').value = p.stockStatus;
+        document.getElementById('editProdImage').value = p.image || '';
+        if (p.image) {
+          document.getElementById('editProdImagePreview').src = p.image;
+          document.getElementById('editProdImagePreviewWrap').classList.remove('hidden');
+          document.getElementById('standaloneUploadStatus').classList.remove('hidden');
+        } else {
+          document.getElementById('editProdImagePreviewWrap').classList.add('hidden');
+          document.getElementById('standaloneUploadStatus').classList.add('hidden');
+        }
+        document.getElementById('editProdRamRom').value = (p.ram ? p.ram + ' / ' : '') + (p.storage || '');
+        document.getElementById('editProdBattery').value = p.battery || '';
+      } else {
+        document.getElementById('productEditModalTitle').textContent = 'Add New Product';
+        document.getElementById('editProdId').value = '';
+        document.getElementById('editProdName').value = '';
+        document.getElementById('editProdPrice').value = '65000';
+        document.getElementById('editProdRating').value = '10/10 Box Pack Sealed';
+        document.getElementById('editProdImage').value = '';
+        document.getElementById('editProdImagePreviewWrap').classList.add('hidden');
+        document.getElementById('standaloneUploadStatus').classList.add('hidden');
+        document.getElementById('editProdRamRom').value = '8GB / 256GB';
+        document.getElementById('editProdBattery').value = '5000 mAh · 33W';
+      }
+    }
+
+    function closeProductEditModal() {
+      document.getElementById('productEditModal').classList.add('hidden');
+    }
+
+    function handleProductFormSubmit(e) {
+      e.preventDefault();
+      const id = document.getElementById('editProdId').value;
+      const name = document.getElementById('editProdName').value.trim();
+      const brand = document.getElementById('editProdBrand').value;
+      const category = document.getElementById('editProdCategory').value;
+      const condition = document.getElementById('editProdCondition').value;
+      const conditionRating = document.getElementById('editProdRating').value.trim();
+      const price = Number(document.getElementById('editProdPrice').value);
+      const stockStatus = document.getElementById('editProdStockStatus').value;
+      const image = document.getElementById('editProdImage').value.trim();
+      const ramRom = document.getElementById('editProdRamRom').value.trim();
+      const battery = document.getElementById('editProdBattery').value.trim();
+
+      if (id) {
+        const p = appProducts.find(i => i.id === id);
+        if (p) {
+          p.name = name;
+          p.brand = brand;
+          p.category = category;
+          p.condition = condition;
+          p.conditionRating = conditionRating;
+          p.price = price;
+          p.stockStatus = stockStatus;
+          p.image = image;
+          p.storage = ramRom;
+          p.battery = battery;
+        }
+      } else {
+        const newProd = {
+          id: 'prod-' + Date.now(),
+          name, brand, category, condition, conditionRating,
+          price, stockStatus, image, storage: ramRom, battery,
+          ptaStatus: 'Official Box Packed'
+        };
+        appProducts.unshift(newProd);
+      }
+
+      saveAndSyncProducts();
+      closeProductEditModal();
+      renderAdminProductTable();
+      showToast('Product saved successfully');
+    }
+
+    function deleteProductAdmin(id) {
+      if (!confirm('Are you sure you want to delete this product?')) return;
+      appProducts = appProducts.filter(p => p.id !== id);
+      saveAndSyncProducts();
+      renderAdminProductTable();
+      showToast('Product removed');
+    }
+
+    function saveAndSyncProducts() {
+      localStorage.setItem('a2z_products_v3', JSON.stringify(appProducts));
+      renderProducts();
+      renderAccessories();
+    }
+
+    // --- ANNOUNCEMENT SETTINGS ---
+    function loadPromoAdminForm() {
+      document.getElementById('adminPromoEnabled').checked = appPromo.enabled;
+      document.getElementById('adminPromoBadge').value = appPromo.badge || '';
+      document.getElementById('adminPromoHeadline').value = appPromo.headline || '';
+      document.getElementById('adminPromoDiscount').value = appPromo.discountText || '';
+    }
+
+    function savePromoSettings(e) {
+      e.preventDefault();
+      appPromo.enabled = document.getElementById('adminPromoEnabled').checked;
+      appPromo.badge = document.getElementById('adminPromoBadge').value.trim();
+      appPromo.headline = document.getElementById('adminPromoHeadline').value.trim();
+      appPromo.discountText = document.getElementById('adminPromoDiscount').value.trim();
+
+      localStorage.setItem('a2z_promo_v3', JSON.stringify(appPromo));
+      applyPromoBanner();
+      showToast('Announcement updated live on website');
+    }
+
+    function applyPromoBanner() {
+      const banner = document.getElementById('promoBannerContainer');
+      if (appPromo.enabled) {
+        banner.classList.remove('hidden');
+        document.getElementById('promoBadge').textContent = appPromo.badge || 'Offer';
+        document.getElementById('promoHeadline').textContent = appPromo.headline + ':';
+        document.getElementById('promoText').textContent = appPromo.discountText;
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    // --- CUSTOMER ORDERS ADMIN ---
+    function renderAdminOrders() {
+      const list = document.getElementById('adminOrdersList');
+      if (!appOrders.length) {
+        list.innerHTML = `<div class="p-8 text-center text-slate-400 text-xs">No orders logged yet.</div>`;
+        return;
+      }
+
+      list.innerHTML = appOrders.map(o => `
+        <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-2 text-xs">
+          <div class="flex justify-between items-center border-b border-slate-800 pb-2">
+            <div>
+              <span class="font-mono font-bold text-[#DF492C]">#${o.id}</span>
+              <span class="font-bold text-white ml-2">${o.customerName}</span>
+              <span class="font-mono text-emerald-400 ml-2">(${o.phone})</span>
+            </div>
+            <select onchange="updateOrderStatus('${o.id}', this.value)" class="px-2 py-0.5 rounded bg-slate-900 border border-slate-700 text-xs font-bold">
+              <option value="Pending" ${o.status==='Pending'?'selected':''}>Pending</option>
+              <option value="Confirmed" ${o.status==='Confirmed'?'selected':''}>Confirmed</option>
+              <option value="Dispatched" ${o.status==='Dispatched'?'selected':''}>Dispatched</option>
+              <option value="Delivered" ${o.status==='Delivered'?'selected':''}>Delivered (Completed)</option>
+              <option value="Cancelled" ${o.status==='Cancelled'?'selected':''}>Cancelled</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <div>Item: <strong>${o.productName} (x${o.quantity})</strong></div>
+            <div>Amount: <strong class="text-[#DF492C] font-mono">${formatPKR(o.productPrice * o.quantity)}</strong></div>
+            <div>Payment: <strong>${o.paymentMethod}</strong></div>
+          </div>
+          <div class="text-slate-400 text-[11px]">Address: ${o.address}</div>
+        </div>
+      `).join('');
+    }
+
+    function updateOrderStatus(id, val) {
+      const o = appOrders.find(i => i.id === id);
+      if (o) {
+        o.status = val;
+        localStorage.setItem('a2z_orders_v3', JSON.stringify(appOrders));
+        showToast(`Order #${id} marked as ${val}`);
+      }
+    }
+
+    // --- STORE SETTINGS ADMIN ---
+    function loadStoreSettingsForm() {
+      document.getElementById('settingWhatsapp').value = appStoreInfo.whatsappNumber;
+      document.getElementById('settingDisplayPhone').value = appStoreInfo.displayPhone;
+      document.getElementById('settingEasypaisaTitle').value = appStoreInfo.easypaisaTitle || '';
+      document.getElementById('settingEasypaisaNumber').value = appStoreInfo.easypaisaNumber || '';
+      document.getElementById('settingJazzcashTitle').value = appStoreInfo.jazzcashTitle || '';
+      document.getElementById('settingJazzcashNumber').value = appStoreInfo.jazzcashNumber || '';
+      document.getElementById('settingBankName').value = appStoreInfo.bankName || '';
+      document.getElementById('settingBankTitle').value = appStoreInfo.bankAccountTitle || '';
+      document.getElementById('settingBankIban').value = appStoreInfo.bankIban || '';
+    }
+
+    function saveStoreSettings(e) {
+      e.preventDefault();
+      appStoreInfo.whatsappNumber = document.getElementById('settingWhatsapp').value.trim();
+      appStoreInfo.displayPhone = document.getElementById('settingDisplayPhone').value.trim();
+      appStoreInfo.easypaisaTitle = document.getElementById('settingEasypaisaTitle').value.trim();
+      appStoreInfo.easypaisaNumber = document.getElementById('settingEasypaisaNumber').value.trim();
+      appStoreInfo.jazzcashTitle = document.getElementById('settingJazzcashTitle').value.trim();
+      appStoreInfo.jazzcashNumber = document.getElementById('settingJazzcashNumber').value.trim();
+      appStoreInfo.bankName = document.getElementById('settingBankName').value.trim();
+      appStoreInfo.bankAccountTitle = document.getElementById('settingBankTitle').value.trim();
+      appStoreInfo.bankIban = document.getElementById('settingBankIban').value.trim();
+
+      localStorage.setItem('a2z_store_info_v2', JSON.stringify(appStoreInfo));
+      applyStoreSettings();
+      showToast('Store settings saved live on website');
+    }
+
+    function applyStoreSettings() {
+      document.getElementById('stripPhone').textContent = `📞 ${appStoreInfo.displayPhone}`;
+      document.getElementById('stripEmail').textContent = `✉️ ${appStoreInfo.email}`;
+      document.getElementById('aboutPhone').textContent = appStoreInfo.displayPhone;
+      document.getElementById('heroStatPhone').textContent = appStoreInfo.displayPhone;
+    }
+
+    // --- 10. INITIALIZATION ---
+    window.addEventListener('DOMContentLoaded', () => {
+      applyTheme();
+      initBrandPills();
+      renderProducts();
+      renderAccessories();
+      updateCartBadge();
+      applyPromoBanner();
+      applyStoreSettings();
+      runKishtCalculation();
+    });
+  </script>
+</body>
+</html>

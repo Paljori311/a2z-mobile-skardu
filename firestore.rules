@@ -1,0 +1,58 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null && request.auth.token.admin == true;
+    }
+
+    function validId(id) {
+      return id is string
+        && id.size() > 0
+        && id.size() <= 128
+        && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function validProduct(data) {
+      return data.keys().hasAll(['name', 'brand', 'price', 'condition', 'stockStatus'])
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 200
+        && data.brand is string && data.brand.size() > 0 && data.brand.size() <= 100
+        && data.price is number && data.price >= 0 && data.price <= 100000000
+        && data.condition in ['New', 'Used']
+        && data.stockStatus in ['In Stock', 'Limited Stock', 'Out of Stock'];
+    }
+
+    match /products/{productId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && validId(productId) && validProduct(request.resource.data);
+      allow delete: if isAdmin() && validId(productId);
+    }
+
+    match /orders/{orderId} {
+      // Customer data is private; only the verified administrator may read/manage it.
+      allow read: if isAdmin();
+      // Orders are created by the trusted callable function using the Admin SDK.
+      allow create: if false;
+      // Status changes and cancellation restocking run through the admin-verified callable function.
+      allow update: if false;
+      allow delete: if false;
+    }
+
+    match /announcements/{announcementId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && validId(announcementId)
+        && request.resource.data.enabled is bool
+        && request.resource.data.headline is string
+        && request.resource.data.headline.size() <= 300
+        && request.resource.data.discountText is string
+        && request.resource.data.discountText.size() <= 300;
+      allow delete: if isAdmin() && validId(announcementId);
+    }
+
+    match /settings/{settingId} {
+      // Store contact and payment instructions are intentionally public website content.
+      allow read: if true;
+      allow create, update: if isAdmin() && validId(settingId);
+      allow delete: if isAdmin() && validId(settingId);
+    }
+  }
+}
