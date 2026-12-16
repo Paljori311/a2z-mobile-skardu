@@ -183,7 +183,11 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
   };
 
   const handleChangePassword = async () => {
-    if (!authUser || newAdminPassword.length < 6) {
+    if (!authUser || !isAdminAuthorized) {
+      setPasswordChangeFeedback('Only an authorized administrator can change this password.');
+      return;
+    }
+    if (newAdminPassword.length < 6) {
       setPasswordChangeFeedback('Use a password with at least 6 characters.');
       return;
     }

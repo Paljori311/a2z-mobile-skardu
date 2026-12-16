@@ -150,3 +150,71 @@ Status is based on source inspection and the limited build test. No live end-to-
 - Production deployment: **NOT PERFORMED**.
 
 **Overall:** Existing MVP is materially more complete now that the missing backend source has been recovered, but it remains PARTIAL / NEEDS TESTING until emulator and browser workflows pass.
+
+
+## Follow-up archive verification — 2026-12-15
+
+The newly supplied `a2z_skardu.zip` was inspected independently. This archive differs from earlier preparation notes in several important ways:
+
+- The archive **does contain** the legacy standalone page and two downloadable ZIP artifacts under both `public/` and stale `dist/`. The standalone page contains the legacy hard-coded admin password strings and a legacy CVV-related field. The three `public/` artifacts have now been removed from the working source copy; `dist/` was excluded from the working copy because it is generated output and must be rebuilt.
+- The archive includes `.env.local` with populated Firebase client configuration entries. Values were not displayed or copied into the working source. The updated source archive must exclude this local environment file.
+- Contrary to earlier notes in this document and `PRODUCTION_DEPLOYMENT.md`, the supplied `firebase.json` **does link** `firestore.rules` for deployment. The rules are present but have not been emulator-tested in this session. Do not deploy them until rules tests pass.
+- `firebase.json` and `src/services/firebase.ts` both currently configure the Firestore emulator at port `8081`.
+- No `vercel.json` or `.git/` metadata is present in the supplied ZIP; GitHub integration, Vercel project settings, and live deployment state cannot be verified from this archive.
+- Root `node_modules/` is absent. The root project requires Node.js `>=24.12.0`, while this inspection environment has Node.js `22.16.0`; root lint/build are therefore not run here.
+- `functions/src/index.ts` contains the callable checkout and admin status functions, including transactional stock reservation and cancellation restocking. Their behavior remains unverified against an Emulator Suite.
+
+**Changes in this follow-up working copy:** removed the three legacy artifacts from `public/`. No application logic, Firebase data, rules, deployment settings, or production resources were changed.
+
+
+### 2026-12-15 execution test results
+
+- `npm --prefix functions run build`: **PASS** — executed successfully with the Functions dependencies supplied in the archive.
+- `npm run lint`: **BLOCKED/FAIL** — attempted; root TypeScript check stopped because `vite/client` type definitions are unavailable (root dependencies are not installed).
+- `npm run build`: **BLOCKED AS EXPECTED** — attempted; the production environment guard stopped because the sanitized working copy does not contain the six required Firebase Web configuration values.
+- Emulator, browser, checkout, admin, stock, and production deployment tests: **PENDING / NOT RUN**.
+
+
+## Continued P0 checkpoint — 2026-12-15
+
+- Reopened source and handoff; no production changes made.
+- `npm --prefix functions run build`: PASS (re-run, TypeScript compiler exit code 0).
+- Firestore rules source review: direct client order create/update/delete denied; order reads admin-claim-only; management writes admin-claim-only. Emulator validation remains pending.
+- Confirmed the order creation callable currently has no App Check enforcement and allows unauthenticated guest calls. This is an abuse/stock-depletion risk; enabling enforcement requires client App Check initialization and Firebase Console provider/site-key setup. Do not require Firebase Auth unless guest checkout is intentionally discontinued.
+- Public `/settings/{settingId}` reads are broader than current app use (`store_config`, `connection_test`). Narrowing public access is recommended after emulator tests.
+- `updateOrderStatusInDb` is an unused direct-write helper; current admin UI uses the secure callable. No source logic changed in this checkpoint.
+- Emulator, browser E2E, root lint/build, and live deployment checks remain blocked/pending because Firebase CLI and root dependencies/configuration are unavailable in this environment.
+
+## Continuation update — 2026-12-16
+
+- Reopened cleaned source and rechecked relevant implementation.
+- Frontend settings reads are limited in current code to `settings/store_config` and `settings/connection_test`; current Firestore rules allow public reads across all settings documents. Tightening the rule to those two document IDs is a clear candidate, but it has **not** been applied because emulator tests are not yet available.
+- Guest checkout is intentional. `createCustomerOrder` currently has no App Check enforcement; do not require Firebase Auth for guest checkout. Configure web App Check first, verify valid/invalid token behavior, then enable callable enforcement.
+- Cancellation restocking is guarded against repeat cancellation in source review.
+- Runtime is Node.js 22.16.0, below the root project's `>=24.12.0` requirement. Two root `npm ci --no-audit --no-fund` attempts timed out; root dependencies were not installed. Root lint/build remain BLOCKED.
+- No source logic, rules, functions, production data, or deployment settings changed. Emulator, browser E2E, and production checks remain pending.
+- Next: use Node >=24.12.0, install root dependencies, run lint/build, then run Firestore rules and callable workflow tests in Firebase Emulator Suite.
+
+## Deployment readiness update � 2026-12-16
+
+This section supersedes earlier pending test notes where later results are now available.
+
+- Root lint: PASS.
+- Root production build: PASS.
+- Firebase Functions build: PASS.
+- Local Auth, Firestore, and Functions emulators: PASS.
+- Admin authentication and custom admin claim: PASS.
+- Catalogue seeding: PASS.
+- Customer checkout and stock deduction: PASS.
+- Admin cancellation and stock restoration: PASS.
+- Duplicate cancellation protection: PASS.
+- Order status progression: PASS.
+- Firestore public settings reads limited to store_config and connection_test: PASS in local emulator tests.
+- Unauthenticated private settings read and write attempts: BLOCKED as intended.
+- Admin store/payment settings save: PASS.
+- Password form visibility: PASS. Actual password change: NOT TESTED.
+- Password update handler authorization guard: implemented; lint and build PASS.
+- Production deployment: NOT YET PERFORMED.
+- Production Firebase project: a2z-mobile-dc750.
+
+No production Firebase data has been changed during these local tests.

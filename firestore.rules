@@ -49,8 +49,8 @@ service cloud.firestore {
     }
 
     match /settings/{settingId} {
-      // Store contact and payment instructions are intentionally public website content.
-      allow read: if true;
+      // Only the website's required public settings documents are readable.
+      allow read: if settingId in ['store_config', 'connection_test'];
       allow create, update: if isAdmin() && validId(settingId);
       allow delete: if isAdmin() && validId(settingId);
     }
