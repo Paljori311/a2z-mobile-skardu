@@ -4,7 +4,6 @@ dist/
 coverage/
 .DS_Store
 *.log
-.env*
 !.env.example
 .firebaserc
 
@@ -14,3 +13,9 @@ admin-tools/.env
 functions/lib/
 functions/node_modules/
 admin-tools/node_modules/
+
+.vercel
+.env*
+!.env.example
+# Local backup files
+*.backup

@@ -195,7 +195,7 @@ The newly supplied `a2z_skardu.zip` was inspected independently. This archive di
 - No source logic, rules, functions, production data, or deployment settings changed. Emulator, browser E2E, and production checks remain pending.
 - Next: use Node >=24.12.0, install root dependencies, run lint/build, then run Firestore rules and callable workflow tests in Firebase Emulator Suite.
 
-## Deployment readiness update — 2026-12-16
+## Deployment readiness update - 2026-12-16
 
 This section supersedes earlier pending test notes where later results are now available.
 
@@ -218,3 +218,52 @@ This section supersedes earlier pending test notes where later results are now a
 - Production Firebase project: a2z-mobile-dc750.
 
 No production Firebase data has been changed during these local tests.
+
+## Continued execution - 2026-12-18
+
+### Backend migration
+- Firebase Cloud Functions deployment was avoided because the owner chose to remain on Firebase Spark.
+- Customer order creation and admin order-status operations were migrated to Vercel API routes.
+- Added:
+  - api/orders.ts
+  - api/admin/order-status.ts
+  - api/_lib/firebase-admin.ts
+  - api/_lib/http.ts
+- Updated src/services/orders.ts to call the Vercel API routes.
+- Google Cloud Workload Identity Federation was configured for the Vercel production environment.
+- Production WIF authentication has NOT yet been verified through a deployment.
+
+### Local verification
+- Firebase Auth and Firestore emulators started successfully.
+- Local admin account authenticated and dashboard opened.
+- Catalogue seeding: PASS.
+- Customer order creation: PASS.
+- Stock deduction: PASS.
+- Admin cancellation: PASS.
+- Stock restoration: PASS.
+- Duplicate cancellation protection: PASS.
+- Pending ? Confirmed ? Shipped ? Delivered: PASS.
+- Duplicate checkout request/idempotency test: NOT TESTED.
+- Production Firebase data was not modified by these local tests.
+
+### Code quality
+- npm run lint: PASS.
+- npm run build: PASS.
+- Vite emitted a non-blocking __dirname configuration warning.
+- Build output generated successfully for Firebase project a2z-mobile-dc750.
+
+### Git and deployment
+- Pending changes include API routes, package files, .gitignore, src/services/orders.ts and handoff documentation.
+- Backup files remain untracked and must not be committed.
+- .env.local and .vercel are ignored by Git.
+- .env.example is explicitly allowed.
+- No commit, push, or production deployment has been confirmed.
+- Production deployment remains NOT PERFORMED.
+
+### Remaining work
+1. Review all API source files and security behavior.
+2. Test duplicate checkout request idempotency.
+3. Verify production WIF authentication after an approved deployment.
+4. Review environment variables and Vercel production configuration.
+5. Review Git changes and remove unnecessary backup files.
+6. Obtain explicit approval before production deployment.

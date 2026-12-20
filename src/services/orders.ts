@@ -1,5 +1,4 @@
-import { getFunctions, httpsCallable, connectFunctionsEmulator } from 'firebase/functions';
-import app from './firebase';
+import { auth } from './firebase';
 
 export interface CreateCustomerOrderInput {
   requestId: string;
@@ -18,32 +17,64 @@ export interface CreateCustomerOrderResult {
   deliveryFee: number;
 }
 
-const functions = getFunctions(app, 'asia-south1');
-if (import.meta.env.VITE_USE_FIREBASE_EMULATORS === 'true') {
-  connectFunctionsEmulator(functions, '127.0.0.1', 5001);
-}
-const createOrderCallable = httpsCallable<CreateCustomerOrderInput, CreateCustomerOrderResult>(
-  functions,
-  'createCustomerOrder',
-);
+type OrderStatus =
+  | 'pending'
+  | 'confirmed'
+  | 'shipped'
+  | 'delivered'
+  | 'cancelled';
 
-/** Creates an order through the trusted server function; the browser never chooses final prices. */
+async function readApiResponse<T>(response: Response): Promise<T> {
+  const data = await response.json().catch(() => null);
+
+  if (!response.ok) {
+    const message =
+      data && typeof data.error === 'string'
+        ? data.error
+        : `Request failed (${response.status}). Please try again.`;
+
+    throw new Error(message);
+  }
+
+  return data as T;
+}
+
+/** Creates an order through the trusted Vercel API. */
 export async function createCustomerOrder(
   input: CreateCustomerOrderInput,
 ): Promise<CreateCustomerOrderResult> {
-  const result = await createOrderCallable(input);
-  return result.data;
+  const response = await fetch('/api/orders', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(input),
+  });
+
+  return readApiResponse<CreateCustomerOrderResult>(response);
 }
 
-
-const updateOrderStatusCallable = httpsCallable<{ orderId: string; status: 'pending' | 'confirmed' | 'shipped' | 'delivered' | 'cancelled' }, { success: boolean }>(
-  functions,
-  'updateAdminOrderStatus',
-);
-
+/** Updates an order using a server-verified Firebase administrator token. */
 export async function updateAdminOrderStatus(
   orderId: string,
-  status: 'pending' | 'confirmed' | 'shipped' | 'delivered' | 'cancelled',
+  status: OrderStatus,
 ): Promise<void> {
-  await updateOrderStatusCallable({ orderId, status });
+  const user = auth.currentUser;
+
+  if (!user) {
+    throw new Error('Please sign in again to update this order.');
+  }
+
+  const idToken = await user.getIdToken();
+
+  const response = await fetch('/api/admin/order-status', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${idToken}`,
+    },
+    body: JSON.stringify({ orderId, status }),
+  });
+
+  await readApiResponse<{ success: boolean }>(response);
 }
