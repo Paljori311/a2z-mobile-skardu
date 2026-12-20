@@ -1,11 +1,11 @@
-﻿import { createHash, randomInt } from 'node:crypto';
-import { adminDb } from './_lib/firebase-admin';
+import { createHash, randomInt } from 'node:crypto';
+import { adminDb } from './_lib/firebase-admin.js';
 import {
   ApiError,
   handleApiError,
   readJsonObject,
   requiredString,
-} from './_lib/http';
+} from './_lib/http.js';
 
 type PaymentMethod = 'cod' | 'easypaisa' | 'jazzcash' | 'pickup';
 
